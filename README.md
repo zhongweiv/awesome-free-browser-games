@@ -1,13 +1,13 @@
 # Awesome Free Instant-Play Browser Games / 免费免下载网页游戏精选名录
 
-> A curated, zero-download directory of **168 free browser games** — including **129 touch-verified mobile games**, **51 open-source web games with upstream GitHub repositories**, and **one-keyboard co-op multiplayer games**. Every entry runs free inside modern desktop or mobile browsers with no account required on [Elunvi Games](https://elunvi.fun/).
+> A curated, zero-download directory of **209 free browser games** — including **135 touch-verified mobile games**, **51 open-source web games with upstream GitHub repositories**, and **one-keyboard co-op multiplayer games**. Every entry runs free inside modern desktop or mobile browsers with no account required on [Elunvi Games](https://elunvi.fun/).
 >
-> 收录 **168 款免费、免下载、免登录打开浏览器即玩的精选网页游戏名录**：含 **129 款真机验证手机触控游戏**、**51 款附带上游 GitHub 源码的开源作品**以及**一台电脑双人/多人同键盘合作游戏**，全部来自 [Elunvi Games 中文站](https://elunvi.fun/?lang=zh-Hans)。
+> 收录 **209 款免费、免下载、免登录打开浏览器即玩的精选网页游戏名录**：含 **135 款真机验证手机触控游戏**、**51 款附带上游 GitHub 源码的开源作品**以及**一台电脑双人/多人同键盘合作游戏**，全部来自 [Elunvi Games 中文站](https://elunvi.fun/?lang=zh-Hans)。
 
 ## Curated Topic Guides / 精选主题导航
 
-- **Full Catalog / 全部游戏 (168)**: [elunvi.fun (EN)](https://elunvi.fun/?lang=en) · [elunvi.fun (简体中文)](https://elunvi.fun/?lang=zh-Hans) · [日本語](https://elunvi.fun/?lang=ja)
-- **Touch-Verified Mobile Games (129)**: [English](https://elunvi.fun/collections/mobile-games?lang=en) · [简体中文](https://elunvi.fun/collections/mobile-games?lang=zh-Hans) · [日本語](https://elunvi.fun/collections/mobile-games?lang=ja)
+- **Full Catalog / 全部游戏 (209)**: [elunvi.fun (EN)](https://elunvi.fun/?lang=en) · [elunvi.fun (简体中文)](https://elunvi.fun/?lang=zh-Hans) · [日本語](https://elunvi.fun/?lang=ja)
+- **Touch-Verified Mobile Games (135)**: [English](https://elunvi.fun/collections/mobile-games?lang=en) · [简体中文](https://elunvi.fun/collections/mobile-games?lang=zh-Hans) · [日本語](https://elunvi.fun/collections/mobile-games?lang=ja)
 - **One-Keyboard Two-Player Co-op**: [English](https://elunvi.fun/collections/same-keyboard?lang=en) · [简体中文](https://elunvi.fun/collections/same-keyboard?lang=zh-Hans) · [日本語](https://elunvi.fun/collections/same-keyboard?lang=ja)
 - **Open-Source Web Games (51)**: [English](https://elunvi.fun/collections/open-source-games?lang=en) · [简体中文](https://elunvi.fun/collections/open-source-games?lang=zh-Hans)
 - **Tower Defense & Strategy**: [English](https://elunvi.fun/collections/tower-defense-strategy?lang=en) · [简体中文](https://elunvi.fun/collections/tower-defense-strategy?lang=zh-Hans)
@@ -24,7 +24,7 @@
 | **Skyhook Rescue (风暴空援)** | Two-player same-keyboard airship rescue game | zh-Hans, en | [EN](https://elunvi.fun/games/skyhook-rescue?lang=en) · [中文](https://elunvi.fun/games/skyhook-rescue?lang=zh-Hans) |
 | **Tidebound (珊瑚航海记)** | Same-keyboard sailing game with solo and two-player co-op | en, zh-Hans | [EN](https://elunvi.fun/games/tidebound?lang=en) · [中文](https://elunvi.fun/games/tidebound?lang=zh-Hans) |
 
-## 2. Touch-Verified Mobile Browser Games (129) / 手机真机触控适配
+## 2. Touch-Verified Mobile Browser Games (135) / 手机真机触控适配
 
 | # | Game / 游戏名 | Genre / 类型 | In-Game Languages | Play Online |
 |---:|---|---|---|---|
@@ -44,119 +44,125 @@
 | 14 | **Birthday Guesser · Binary Oracle (你的生日，我来猜 · 心灵读数)** | Brain training (益智) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/tanjoubi-guess?lang=en) · [中文](https://elunvi.fun/games/tanjoubi-guess?lang=zh-Hans) |
 | 15 | **BOOM: 99-Bot Arena (爆弹大逃杀 · BOOM)** | Arcade (街机) | zh-Hans, en | [EN](https://elunvi.fun/games/boom?lang=en) · [中文](https://elunvi.fun/games/boom?lang=zh-Hans) |
 | 16 | **Bouncy Party (云端糖果乐园 · BOUNCY PARTY)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/bouncy-party?lang=en) · [中文](https://elunvi.fun/games/bouncy-party?lang=zh-Hans) |
-| 17 | **BrickGuard (积木防线)** | Tower defense (塔防) | zh-Hans, en | [EN](https://elunvi.fun/games/brickguard?lang=en) · [中文](https://elunvi.fun/games/brickguard?lang=zh-Hans) |
-| 18 | **Bubble Balloon (泡泡飞行记)** | Arcade (街机) | zh-Hans, en | [EN](https://elunvi.fun/games/bubble-balloon?lang=en) · [中文](https://elunvi.fun/games/bubble-balloon?lang=zh-Hans) |
-| 19 | **Cake Nappe · Frosting Master (蛋糕抹面 · 奶油匠人)** | Simulation (模拟经营) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/cake-nappe?lang=en) · [中文](https://elunvi.fun/games/cake-nappe?lang=zh-Hans) |
-| 20 | **Calamity Survivors** | Horde survival (割草生存) | zh-Hans, en | [EN](https://elunvi.fun/games/calamity-survivors?lang=en) · [中文](https://elunvi.fun/games/calamity-survivors?lang=zh-Hans) |
-| 21 | **Candy Match (糖果消消乐)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/candy-match?lang=en) · [中文](https://elunvi.fun/games/candy-match?lang=zh-Hans) |
-| 22 | **Catch Pig (抓小猪)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/catch-pig?lang=en) · [中文](https://elunvi.fun/games/catch-pig?lang=zh-Hans) |
-| 23 | **Chalk Dodge · Classroom Reflex (躲避粉笔 · 课堂打盹大作战)** | Arcade (街机) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/chalk-dodge?lang=en) · [中文](https://elunvi.fun/games/chalk-dodge?lang=zh-Hans) |
-| 24 | **Charge Tank (战车向前冲)** | Strategy (策略) | zh-Hans, en | [EN](https://elunvi.fun/games/charge-tank?lang=en) · [中文](https://elunvi.fun/games/charge-tank?lang=zh-Hans) |
-| 25 | **Christmas Match (圣诞消消乐)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/christmas-match?lang=en) · [中文](https://elunvi.fun/games/christmas-match?lang=zh-Hans) |
-| 26 | **Cinderwatch (余烬守望)** | Tower defense (塔防) | zh-Hans, en | [EN](https://elunvi.fun/games/cinderwatch?lang=en) · [中文](https://elunvi.fun/games/cinderwatch?lang=zh-Hans) |
-| 27 | **Clockwork Heist (钟楼奇盗)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/clockwork-heist?lang=en) · [中文](https://elunvi.fun/games/clockwork-heist?lang=zh-Hans) |
-| 28 | **Cute Sketch Morph (怎么画都会变成可爱的女孩)** | Simulation (模拟经营) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/kawaii-oekaki?lang=en) · [中文](https://elunvi.fun/games/kawaii-oekaki?lang=zh-Hans) |
-| 29 | **Dawnlings (晨光小灵 · Dawnlings)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/dawnlings?lang=en) · [中文](https://elunvi.fun/games/dawnlings?lang=zh-Hans) |
-| 30 | **DEAD END 319 · Risk Button (319 死局按钮 · 按一次 200 万)** | Arcade (街机) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/dead-end-319?lang=en) · [中文](https://elunvi.fun/games/dead-end-319?lang=zh-Hans) |
-| 31 | **Dead End Drive** | Shooter (射击) | zh-Hans, en | [EN](https://elunvi.fun/games/dead-end-drive?lang=en) · [中文](https://elunvi.fun/games/dead-end-drive?lang=zh-Hans) |
-| 32 | **Dragon Shooter (打了个龙)** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/dragon?lang=en) · [中文](https://elunvi.fun/games/dragon?lang=zh-Hans) |
-| 33 | **Draw Water Glass (画线水杯)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/draw-water-glass?lang=en) · [中文](https://elunvi.fun/games/draw-water-glass?lang=zh-Hans) |
-| 34 | **Dune Surfer (沙丘滑手)** | Sports (体育) | zh-Hans, en | [EN](https://elunvi.fun/games/dune-surfer?lang=en) · [中文](https://elunvi.fun/games/dune-surfer?lang=zh-Hans) |
-| 35 | **ECHO: The Atrium (回响中庭 · 时空镜像解谜)** | Puzzle (益智解谜) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/echo-play?lang=en) · [中文](https://elunvi.fun/games/echo-play?lang=zh-Hans) |
-| 36 | **Ember Freight (余烬货运线)** | Strategy (策略) | zh-Hans, en | [EN](https://elunvi.fun/games/ember-freight?lang=en) · [中文](https://elunvi.fun/games/ember-freight?lang=zh-Hans) |
-| 37 | **Ember Path (余烬之路)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/ember-path?lang=en) · [中文](https://elunvi.fun/games/ember-path?lang=zh-Hans) |
-| 38 | **Emberwalker (余烬行者)** | Horde survival (割草生存) | zh-Hans, en | [EN](https://elunvi.fun/games/emberwalker?lang=en) · [中文](https://elunvi.fun/games/emberwalker?lang=zh-Hans) |
-| 39 | **Face Makeover Simulator 3D (全脸化妆模拟器 · 3D 变装工坊)** | Simulation (模拟经营) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/face-makeover?lang=en) · [中文](https://elunvi.fun/games/face-makeover?lang=zh-Hans) |
-| 40 | **Find the Raden · Craft Puzzle (寻找螺钿 · 漆器纹样挑错)** | Puzzle (益智解谜) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/raden-puzzle?lang=en) · [中文](https://elunvi.fun/games/raden-puzzle?lang=zh-Hans) |
-| 41 | **FLUFF · Wash the Plushie (清洗毛绒玩偶 · FLUFF 舒压洗护)** | Simulation (模拟经营) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/fluff-wash?lang=en) · [中文](https://elunvi.fun/games/fluff-wash?lang=zh-Hans) |
-| 42 | **Fog Shepherd (雾林引鹿)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/fog-shepherd?lang=en) · [中文](https://elunvi.fun/games/fog-shepherd?lang=zh-Hans) |
-| 43 | **Frontier Atlas (边境舆图)** | Strategy (策略) | en, zh-Hans | [EN](https://elunvi.fun/games/frontier-atlas?lang=en) · [中文](https://elunvi.fun/games/frontier-atlas?lang=zh-Hans) |
-| 44 | **Glass Greenhouse (云端玻璃花房)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/glass-greenhouse?lang=en) · [中文](https://elunvi.fun/games/glass-greenhouse?lang=zh-Hans) |
-| 45 | **God Simulator (上帝模拟器)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/god-simulator?lang=en) · [中文](https://elunvi.fun/games/god-simulator?lang=zh-Hans) |
-| 46 | **Grandma’s Penghu Bay (外婆澎湖湾)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/grandmas-penghu-bay?lang=en) · [中文](https://elunvi.fun/games/grandmas-penghu-bay?lang=zh-Hans) |
-| 47 | **GYAKUSHIN · Push the Lead Back (倒插铅芯 · 按芯还原)** | Arcade (街机) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/gyakushin-pen?lang=en) · [中文](https://elunvi.fun/games/gyakushin-pen?lang=zh-Hans) |
-| 48 | **Hex Fragments (六角碎片拼图)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/hex-fragments?lang=en) · [中文](https://elunvi.fun/games/hex-fragments?lang=zh-Hans) |
-| 49 | **Hourglass (沙漏行旅)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/hourglass?lang=en) · [中文](https://elunvi.fun/games/hourglass?lang=zh-Hans) |
-| 50 | **HyperRogue (HyperRogue · 曲境探险)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/hyperrogue?lang=en) · [中文](https://elunvi.fun/games/hyperrogue?lang=zh-Hans) |
-| 51 | **Ink Fox (墨狐)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/ink-fox?lang=en) · [中文](https://elunvi.fun/games/ink-fox?lang=zh-Hans) |
-| 52 | **Isleward (浮岛守望)** | Tower defense (塔防) | zh-Hans, en | [EN](https://elunvi.fun/games/isleward?lang=en) · [中文](https://elunvi.fun/games/isleward?lang=zh-Hans) |
-| 53 | **Jellyworks (软糖工厂 · Jellyworks)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/jellyworks?lang=en) · [中文](https://elunvi.fun/games/jellyworks?lang=zh-Hans) |
-| 54 | **Jungle Jetboat Jump (丛林快艇：跃峡)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/jungle-jetboat-jump?lang=en) · [中文](https://elunvi.fun/games/jungle-jetboat-jump?lang=zh-Hans) |
-| 55 | **Kartboard (纸板卡丁车 · Kartboard)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/kartboard?lang=en) · [中文](https://elunvi.fun/games/kartboard?lang=zh-Hans) |
-| 56 | **Kintsugi Mountain (金缮山)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/kintsugi-mountain?lang=en) · [中文](https://elunvi.fun/games/kintsugi-mountain?lang=zh-Hans) |
-| 57 | **Kite Rider (风筝骑手)** | Sports (体育) | zh-Hans, en | [EN](https://elunvi.fun/games/kite-rider?lang=en) · [中文](https://elunvi.fun/games/kite-rider?lang=zh-Hans) |
-| 58 | **Lantern Vault (灯影地宫)** | Card games (卡牌) | en, zh-Hans | [EN](https://elunvi.fun/games/lantern-vault?lang=en) · [中文](https://elunvi.fun/games/lantern-vault?lang=zh-Hans) |
-| 59 | **Lanternfall (提灯远行 · Lanternfall)** | Role-playing (角色扮演) | en, zh-Hans | [EN](https://elunvi.fun/games/lanternfall?lang=en) · [中文](https://elunvi.fun/games/lanternfall?lang=zh-Hans) |
-| 60 | **Legend Journey (传奇之旅)** | Role-playing (角色扮演) | zh-Hans, en | [EN](https://elunvi.fun/games/legend-journey?lang=en) · [中文](https://elunvi.fun/games/legend-journey?lang=zh-Hans) |
-| 61 | **Lie Flat Defense (来躺平呀)** | Strategy (策略) | zh-Hans, en | [EN](https://elunvi.fun/games/lie-flat?lang=en) · [中文](https://elunvi.fun/games/lie-flat?lang=zh-Hans) |
-| 62 | **Little City (手绘小城)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/little-city?lang=en) · [中文](https://elunvi.fun/games/little-city?lang=zh-Hans) |
-| 63 | **Living Trees: 40,000 Leaves (林间风语 · 四万叶片风动)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/living-trees?lang=en) · [中文](https://elunvi.fun/games/living-trees?lang=zh-Hans) |
-| 64 | **Lumen Net (织光网络)** | Puzzle (益智解谜) | en, zh-Hans, zh-Hant | [EN](https://elunvi.fun/games/net?lang=en) · [中文](https://elunvi.fun/games/net?lang=zh-Hans) |
-| 65 | **MARUGORI · Ice Ball Carving (削圆冰 · 手工凿冰球)** | Simulation (模拟经营) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/marugori-ice?lang=en) · [中文](https://elunvi.fun/games/marugori-ice?lang=zh-Hans) |
-| 66 | **Meridian Motorsport (子午线竞速)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/meridian-race?lang=en) · [中文](https://elunvi.fun/games/meridian-race?lang=zh-Hans) |
-| 67 | **Mirror Sea (镜海)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/mirror-sea?lang=en) · [中文](https://elunvi.fun/games/mirror-sea?lang=zh-Hans) |
-| 68 | **Mossmere · A Living Miniature (苔湖镇 · 微缩城邦生态)** | Simulation (模拟经营) | en, zh-Hans | [EN](https://elunvi.fun/games/mossmere?lang=en) · [中文](https://elunvi.fun/games/mossmere?lang=zh-Hans) |
-| 69 | **Night Alley Dash 5000 (霓虹夜街狂奔 · 5000米大逃亡)** | Action (动作) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/night-alley-dash?lang=en) · [中文](https://elunvi.fun/games/night-alley-dash?lang=zh-Hans) |
-| 70 | **Night Voltage (夜电街球)** | Sports (体育) | zh-Hans, en | [EN](https://elunvi.fun/games/night-voltage?lang=en) · [中文](https://elunvi.fun/games/night-voltage?lang=zh-Hans) |
-| 71 | **NightClub: Drift & Speed (夜城漂移 · NightClub: Drift & Speed)** | Racing (竞速) | zh-Hans, en, es, fr, hi, pl | [EN](https://elunvi.fun/games/nightclub-driftspeed?lang=en) · [中文](https://elunvi.fun/games/nightclub-driftspeed?lang=zh-Hans) |
-| 72 | **Nightward (守夜人 · Nightward)** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/nightward?lang=en) · [中文](https://elunvi.fun/games/nightward?lang=zh-Hans) |
-| 73 | **NIJIMIX ニジミックス** | Puzzle (益智解谜) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/nijimix?lang=en) · [中文](https://elunvi.fun/games/nijimix?lang=zh-Hans) |
-| 74 | **No Far Shore (没有对岸)** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/no-far-shore?lang=en) · [中文](https://elunvi.fun/games/no-far-shore?lang=zh-Hans) |
-| 75 | **One Stroke Beads (一笔连珠)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/one-stroke-beads?lang=en) · [中文](https://elunvi.fun/games/one-stroke-beads?lang=zh-Hans) |
-| 76 | **OpenShanshui: Ink Peaks Flight (飞越水墨山水 · OpenShanshui)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/openshanshui?lang=en) · [中文](https://elunvi.fun/games/openshanshui?lang=zh-Hans) |
-| 77 | **Paper Dragon (纸龙穿峡)** | Arcade (街机) | zh-Hans, en | [EN](https://elunvi.fun/games/paper-dragon?lang=en) · [中文](https://elunvi.fun/games/paper-dragon?lang=zh-Hans) |
-| 78 | **Paper Moon Stairs (纸灯登月)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/paper-moon-stairs?lang=en) · [中文](https://elunvi.fun/games/paper-moon-stairs?lang=zh-Hans) |
-| 79 | **Paper Squadron (纸上飞机大战)** | Shooter (射击) | zh-Hans, en | [EN](https://elunvi.fun/games/plane-battle?lang=en) · [中文](https://elunvi.fun/games/plane-battle?lang=zh-Hans) |
-| 80 | **Papertrails (纸境漫游 · Papertrails)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/papertrails?lang=en) · [中文](https://elunvi.fun/games/papertrails?lang=zh-Hans) |
-| 81 | **Petal Pals (花原伙伴 · Petal Pals)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/petal-pals?lang=en) · [中文](https://elunvi.fun/games/petal-pals?lang=zh-Hans) |
-| 82 | **Petit Goal (街头小球王 · Petit Goal)** | Sports (体育) | zh-Hans, en, fr | [EN](https://elunvi.fun/games/petit-goal?lang=en) · [中文](https://elunvi.fun/games/petit-goal?lang=zh-Hans) |
-| 83 | **Ply2D Voxel Drift (2.5D 像素保时捷漂移)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/ply2d-drift?lang=en) · [中文](https://elunvi.fun/games/ply2d-drift?lang=zh-Hans) |
-| 84 | **Pocket Aces (Pocket Aces · 口袋牌队)** | Card games (卡牌) | zh-Hans, en | [EN](https://elunvi.fun/games/pocket-aces?lang=en) · [中文](https://elunvi.fun/games/pocket-aces?lang=zh-Hans) |
-| 85 | **Porcelain Balance Dash (极速踩稳大挑战 · 和风平衡跑)** | Arcade (街机) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/porcelain-balance-dash?lang=en) · [中文](https://elunvi.fun/games/porcelain-balance-dash?lang=zh-Hans) |
-| 86 | **Presence While Shampooing (洗发水的气息 · 深夜浴室恐怖)** | Adventure (冒险) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/shampoo-no-kehai?lang=en) · [中文](https://elunvi.fun/games/shampoo-no-kehai?lang=zh-Hans) |
-| 87 | **Prism Carom (琉璃弹珠)** | Puzzle (益智解谜) | en, zh-Hans | [EN](https://elunvi.fun/games/prism-carom?lang=en) · [中文](https://elunvi.fun/games/prism-carom?lang=zh-Hans) |
-| 88 | **Prism Fall (晶簇消除)** | Puzzle (益智解谜) | en, zh-Hans, zh-Hant | [EN](https://elunvi.fun/games/same-game?lang=en) · [中文](https://elunvi.fun/games/same-game?lang=zh-Hans) |
-| 89 | **Put Your Phone Down · Focus Bear (放下手机 · 小熊专注陪伴)** | Simulation (模拟经营) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/put-your-phone-down?lang=en) · [中文](https://elunvi.fun/games/put-your-phone-down?lang=zh-Hans) |
-| 90 | **Roadster: Cybercity Run (Roadster · 飞跃巨城)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/roadster?lang=en) · [中文](https://elunvi.fun/games/roadster?lang=zh-Hans) |
-| 91 | **Rust Bloom (铁锈花园)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/rust-bloom?lang=en) · [中文](https://elunvi.fun/games/rust-bloom?lang=zh-Hans) |
-| 92 | **Save the Dog (救救狗狗)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/save-the-dog?lang=en) · [中文](https://elunvi.fun/games/save-the-dog?lang=zh-Hans) |
-| 93 | **Shower Rhythm Prank (听声掩护大作战 · 水声节奏)** | Arcade (街机) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/shower-rhythm-prank?lang=en) · [中文](https://elunvi.fun/games/shower-rhythm-prank?lang=zh-Hans) |
-| 94 | **Sky Library (天穹书海)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/sky-library?lang=en) · [中文](https://elunvi.fun/games/sky-library?lang=zh-Hans) |
-| 95 | **Sky Raiders: Metal Storm HD (天空掠袭者 · 金属风暴 HD)** | Shooter (射击) | zh-Hans, en | [EN](https://elunvi.fun/games/sky-raiders?lang=en) · [中文](https://elunvi.fun/games/sky-raiders?lang=zh-Hans) |
-| 96 | **Skyfarer (鲸背信使)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/skyfarer?lang=en) · [中文](https://elunvi.fun/games/skyfarer?lang=zh-Hans) |
-| 97 | **Skyhook Rescue (风暴空援)** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/skyhook-rescue?lang=en) · [中文](https://elunvi.fun/games/skyhook-rescue?lang=zh-Hans) |
-| 98 | **Sleep Until the Interview! (赖床到面试前一秒)** | Arcade (街机) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/sleep-till-interview?lang=en) · [中文](https://elunvi.fun/games/sleep-till-interview?lang=zh-Hans) |
-| 99 | **Slingsong (星弦飞跃 · Slingsong)** | Arcade (街机) | en, zh-Hans | [EN](https://elunvi.fun/games/slingsong?lang=en) · [中文](https://elunvi.fun/games/slingsong?lang=zh-Hans) |
-| 100 | **Snow Globe (雪境翻转)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/snow-globe?lang=en) · [中文](https://elunvi.fun/games/snow-globe?lang=zh-Hans) |
-| 101 | **Snowball · Winter Night (雪球 · 冬夜)** | Arcade (街机) | zh-Hans, en | [EN](https://elunvi.fun/games/snowball?lang=en) · [中文](https://elunvi.fun/games/snowball?lang=zh-Hans) |
-| 102 | **Soulforge (灵魂锻炉)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/soulforge?lang=en) · [中文](https://elunvi.fun/games/soulforge?lang=zh-Hans) |
-| 103 | **Space Mower (小行星割草机)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/space-mower?lang=en) · [中文](https://elunvi.fun/games/space-mower?lang=zh-Hans) |
-| 104 | **Stained Glass (彩窗之光)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/stained-glass?lang=en) · [中文](https://elunvi.fun/games/stained-glass?lang=zh-Hans) |
-| 105 | **Starfall (星陨战纪 · Starfall)** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/xingyun-moba?lang=en) · [中文](https://elunvi.fun/games/xingyun-moba?lang=zh-Hans) |
-| 106 | **Starlight Train (星夜列车)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/starlight-train?lang=en) · [中文](https://elunvi.fun/games/starlight-train?lang=zh-Hans) |
-| 107 | **Starwatch (星哨塔防 · Starwatch)** | Tower defense (塔防) | zh-Hans, en | [EN](https://elunvi.fun/games/starwatch?lang=en) · [中文](https://elunvi.fun/games/starwatch?lang=zh-Hans) |
-| 108 | **Stick & Steel** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/stick-steel?lang=en) · [中文](https://elunvi.fun/games/stick-steel?lang=zh-Hans) |
-| 109 | **Storm Surfer (风暴冲浪)** | Sports (体育) | zh-Hans, en | [EN](https://elunvi.fun/games/storm-surfer?lang=en) · [中文](https://elunvi.fun/games/storm-surfer?lang=zh-Hans) |
-| 110 | **STORM: First Lightning (雷霆空战 · STORM)** | Shooter (射击) | zh-Hans, en | [EN](https://elunvi.fun/games/storm?lang=en) · [中文](https://elunvi.fun/games/storm?lang=zh-Hans) |
-| 111 | **Sunflower Silhouette (向日葵剪影)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/sunflower-silhouette?lang=en) · [中文](https://elunvi.fun/games/sunflower-silhouette?lang=zh-Hans) |
-| 112 | **Sunshine Train Battle (晴空列车激战)** | Shooter (射击) | zh-Hans, en | [EN](https://elunvi.fun/games/sunshine-train-battle?lang=en) · [中文](https://elunvi.fun/games/sunshine-train-battle?lang=zh-Hans) |
-| 113 | **Survive 100 Days (求生100天)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/survive-100?lang=en) · [中文](https://elunvi.fun/games/survive-100?lang=zh-Hans) |
-| 114 | **The 50th Floor · Last Elevator (最后一部电梯 · 50层求生抉择)** | Strategy (策略) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/fiftieth-floor?lang=en) · [中文](https://elunvi.fun/games/fiftieth-floor?lang=zh-Hans) |
-| 115 | **The Kill Line (斩杀线)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/zhanshaxian?lang=en) · [中文](https://elunvi.fun/games/zhanshaxian?lang=zh-Hans) |
-| 116 | **THIMBLE KNIGHTS: Animal Card Battle (顶针骑士团 · 动物卡牌对战)** | Card games (卡牌) | zh-Hans, en | [EN](https://elunvi.fun/games/thimble-knights?lang=en) · [中文](https://elunvi.fun/games/thimble-knights?lang=zh-Hans) |
-| 117 | **Three Inches Tall (三英寸高 · 迷你厨房赛车)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/three-inches-tall?lang=en) · [中文](https://elunvi.fun/games/three-inches-tall?lang=zh-Hans) |
-| 118 | **Three Kingdoms Puzzles (三国解谜)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/three-kingdoms?lang=en) · [中文](https://elunvi.fun/games/three-kingdoms?lang=zh-Hans) |
-| 119 | **Tidebound (珊瑚航海记)** | Adventure (冒险) | en, zh-Hans | [EN](https://elunvi.fun/games/tidebound?lang=en) · [中文](https://elunvi.fun/games/tidebound?lang=zh-Hans) |
-| 120 | **Tokyo Drift (东京漂移 · Tokyo Drift)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/tokyo-drift?lang=en) · [中文](https://elunvi.fun/games/tokyo-drift?lang=zh-Hans) |
-| 121 | **Train Painter (绘轨列车)** | Arcade (街机) | zh-Hans, en | [EN](https://elunvi.fun/games/train-painter?lang=en) · [中文](https://elunvi.fun/games/train-painter?lang=zh-Hans) |
-| 122 | **TSUCHIDAMA · Shiny Mud Ball (闪亮泥球 · 光泽抛光)** | Simulation (模拟经营) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/tsuchidama-clay?lang=en) · [中文](https://elunvi.fun/games/tsuchidama-clay?lang=zh-Hans) |
-| 123 | **Uncle Wang’s Life (王大爷的生活)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/uncle-wang-life?lang=en) · [中文](https://elunvi.fun/games/uncle-wang-life?lang=zh-Hans) |
-| 124 | **Voidlight (虚空之光 · Voidlight)** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/voidlight?lang=en) · [中文](https://elunvi.fun/games/voidlight?lang=zh-Hans) |
-| 125 | **Weird Invasion (诡异入侵)** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/weird-invasion?lang=en) · [中文](https://elunvi.fun/games/weird-invasion?lang=zh-Hans) |
-| 126 | **Whale Song (幽蓝鲸歌)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/whale-song?lang=en) · [中文](https://elunvi.fun/games/whale-song?lang=zh-Hans) |
-| 127 | **Zombie Attack (僵尸袭来)** | Tower defense (塔防) | zh-Hans (partial: en) | [EN](https://elunvi.fun/games/zombie-attack?lang=en) · [中文](https://elunvi.fun/games/zombie-attack?lang=zh-Hans) |
-| 128 | **Zombie Gunner (僵尸枪手)** | Shooter (射击) | zh-Hans, en | [EN](https://elunvi.fun/games/zombie-gunner?lang=en) · [中文](https://elunvi.fun/games/zombie-gunner?lang=zh-Hans) |
-| 129 | **Zombie Merge Defense (合成塔防打僵尸)** | Tower defense (塔防) | zh-Hans, en | [EN](https://elunvi.fun/games/zombie-merge-defense?lang=en) · [中文](https://elunvi.fun/games/zombie-merge-defense?lang=zh-Hans) |
+| 17 | **Breakline (破浪线 · Breakline 3D 冲浪)** | Sports (体育) | zh-Hans, en | [EN](https://elunvi.fun/games/breakline?lang=en) · [中文](https://elunvi.fun/games/breakline?lang=zh-Hans) |
+| 18 | **BrickGuard (积木防线)** | Tower defense (塔防) | zh-Hans, en | [EN](https://elunvi.fun/games/brickguard?lang=en) · [中文](https://elunvi.fun/games/brickguard?lang=zh-Hans) |
+| 19 | **Bubble Balloon (泡泡飞行记)** | Arcade (街机) | zh-Hans, en | [EN](https://elunvi.fun/games/bubble-balloon?lang=en) · [中文](https://elunvi.fun/games/bubble-balloon?lang=zh-Hans) |
+| 20 | **Cake Nappe · Frosting Master (蛋糕抹面 · 奶油匠人)** | Simulation (模拟经营) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/cake-nappe?lang=en) · [中文](https://elunvi.fun/games/cake-nappe?lang=zh-Hans) |
+| 21 | **Calamity Survivors** | Horde survival (割草生存) | zh-Hans, en | [EN](https://elunvi.fun/games/calamity-survivors?lang=en) · [中文](https://elunvi.fun/games/calamity-survivors?lang=zh-Hans) |
+| 22 | **Candy Match (糖果消消乐)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/candy-match?lang=en) · [中文](https://elunvi.fun/games/candy-match?lang=zh-Hans) |
+| 23 | **Catch Pig (抓小猪)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/catch-pig?lang=en) · [中文](https://elunvi.fun/games/catch-pig?lang=zh-Hans) |
+| 24 | **Chalk Dodge · Classroom Reflex (躲避粉笔 · 课堂打盹大作战)** | Arcade (街机) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/chalk-dodge?lang=en) · [中文](https://elunvi.fun/games/chalk-dodge?lang=zh-Hans) |
+| 25 | **Charge Tank (战车向前冲)** | Strategy (策略) | zh-Hans, en | [EN](https://elunvi.fun/games/charge-tank?lang=en) · [中文](https://elunvi.fun/games/charge-tank?lang=zh-Hans) |
+| 26 | **Christmas Match (圣诞消消乐)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/christmas-match?lang=en) · [中文](https://elunvi.fun/games/christmas-match?lang=zh-Hans) |
+| 27 | **Cinderwatch (余烬守望)** | Tower defense (塔防) | zh-Hans, en | [EN](https://elunvi.fun/games/cinderwatch?lang=en) · [中文](https://elunvi.fun/games/cinderwatch?lang=zh-Hans) |
+| 28 | **Clockwork Heist (钟楼奇盗)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/clockwork-heist?lang=en) · [中文](https://elunvi.fun/games/clockwork-heist?lang=zh-Hans) |
+| 29 | **Cute Sketch Morph (怎么画都会变成可爱的女孩)** | Simulation (模拟经营) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/kawaii-oekaki?lang=en) · [中文](https://elunvi.fun/games/kawaii-oekaki?lang=zh-Hans) |
+| 30 | **Dawnlings (晨光小灵 · Dawnlings)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/dawnlings?lang=en) · [中文](https://elunvi.fun/games/dawnlings?lang=zh-Hans) |
+| 31 | **DEAD END 319 · Risk Button (319 死局按钮 · 按一次 200 万)** | Arcade (街机) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/dead-end-319?lang=en) · [中文](https://elunvi.fun/games/dead-end-319?lang=zh-Hans) |
+| 32 | **Dead End Drive** | Shooter (射击) | zh-Hans, en | [EN](https://elunvi.fun/games/dead-end-drive?lang=en) · [中文](https://elunvi.fun/games/dead-end-drive?lang=zh-Hans) |
+| 33 | **Dragon Shooter (打了个龙)** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/dragon?lang=en) · [中文](https://elunvi.fun/games/dragon?lang=zh-Hans) |
+| 34 | **Draw Water Glass (画线水杯)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/draw-water-glass?lang=en) · [中文](https://elunvi.fun/games/draw-water-glass?lang=zh-Hans) |
+| 35 | **Dune Surfer (沙丘滑手)** | Sports (体育) | zh-Hans, en | [EN](https://elunvi.fun/games/dune-surfer?lang=en) · [中文](https://elunvi.fun/games/dune-surfer?lang=zh-Hans) |
+| 36 | **ECHO: The Atrium (回响中庭 · 时空镜像解谜)** | Puzzle (益智解谜) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/echo-play?lang=en) · [中文](https://elunvi.fun/games/echo-play?lang=zh-Hans) |
+| 37 | **Ember Freight (余烬货运线)** | Strategy (策略) | zh-Hans, en | [EN](https://elunvi.fun/games/ember-freight?lang=en) · [中文](https://elunvi.fun/games/ember-freight?lang=zh-Hans) |
+| 38 | **Ember Path (余烬之路)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/ember-path?lang=en) · [中文](https://elunvi.fun/games/ember-path?lang=zh-Hans) |
+| 39 | **Emberwalker (余烬行者)** | Horde survival (割草生存) | zh-Hans, en | [EN](https://elunvi.fun/games/emberwalker?lang=en) · [中文](https://elunvi.fun/games/emberwalker?lang=zh-Hans) |
+| 40 | **Face Makeover Simulator 3D (全脸化妆模拟器 · 3D 变装工坊)** | Simulation (模拟经营) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/face-makeover?lang=en) · [中文](https://elunvi.fun/games/face-makeover?lang=zh-Hans) |
+| 41 | **Find the Raden · Craft Puzzle (寻找螺钿 · 漆器纹样挑错)** | Puzzle (益智解谜) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/raden-puzzle?lang=en) · [中文](https://elunvi.fun/games/raden-puzzle?lang=zh-Hans) |
+| 42 | **FLUFF · Wash the Plushie (清洗毛绒玩偶 · FLUFF 舒压洗护)** | Simulation (模拟经营) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/fluff-wash?lang=en) · [中文](https://elunvi.fun/games/fluff-wash?lang=zh-Hans) |
+| 43 | **Fog Shepherd (雾林引鹿)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/fog-shepherd?lang=en) · [中文](https://elunvi.fun/games/fog-shepherd?lang=zh-Hans) |
+| 44 | **FOXSHIFT (赤狐跃迁 · FOXSHIFT 3D 机甲空战)** | Shooter (射击) | zh-Hans, en | [EN](https://elunvi.fun/games/foxshift?lang=en) · [中文](https://elunvi.fun/games/foxshift?lang=zh-Hans) |
+| 45 | **Frontier Atlas (边境舆图)** | Strategy (策略) | en, zh-Hans | [EN](https://elunvi.fun/games/frontier-atlas?lang=en) · [中文](https://elunvi.fun/games/frontier-atlas?lang=zh-Hans) |
+| 46 | **Glass Greenhouse (云端玻璃花房)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/glass-greenhouse?lang=en) · [中文](https://elunvi.fun/games/glass-greenhouse?lang=zh-Hans) |
+| 47 | **God Simulator (上帝模拟器)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/god-simulator?lang=en) · [中文](https://elunvi.fun/games/god-simulator?lang=zh-Hans) |
+| 48 | **Grandma’s Penghu Bay (外婆澎湖湾)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/grandmas-penghu-bay?lang=en) · [中文](https://elunvi.fun/games/grandmas-penghu-bay?lang=zh-Hans) |
+| 49 | **GYAKUSHIN · Push the Lead Back (倒插铅芯 · 按芯还原)** | Arcade (街机) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/gyakushin-pen?lang=en) · [中文](https://elunvi.fun/games/gyakushin-pen?lang=zh-Hans) |
+| 50 | **Hex Fragments (六角碎片拼图)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/hex-fragments?lang=en) · [中文](https://elunvi.fun/games/hex-fragments?lang=zh-Hans) |
+| 51 | **Hourglass (沙漏行旅)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/hourglass?lang=en) · [中文](https://elunvi.fun/games/hourglass?lang=zh-Hans) |
+| 52 | **HyperRogue (HyperRogue · 曲境探险)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/hyperrogue?lang=en) · [中文](https://elunvi.fun/games/hyperrogue?lang=zh-Hans) |
+| 53 | **Ink Fox (墨狐)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/ink-fox?lang=en) · [中文](https://elunvi.fun/games/ink-fox?lang=zh-Hans) |
+| 54 | **Isleward (浮岛守望)** | Tower defense (塔防) | zh-Hans, en | [EN](https://elunvi.fun/games/isleward?lang=en) · [中文](https://elunvi.fun/games/isleward?lang=zh-Hans) |
+| 55 | **Jellyworks (软糖工厂 · Jellyworks)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/jellyworks?lang=en) · [中文](https://elunvi.fun/games/jellyworks?lang=zh-Hans) |
+| 56 | **Jungle Jetboat Jump (丛林快艇：跃峡)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/jungle-jetboat-jump?lang=en) · [中文](https://elunvi.fun/games/jungle-jetboat-jump?lang=zh-Hans) |
+| 57 | **Kartboard (纸板卡丁车 · Kartboard)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/kartboard?lang=en) · [中文](https://elunvi.fun/games/kartboard?lang=zh-Hans) |
+| 58 | **Kintsugi Mountain (金缮山)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/kintsugi-mountain?lang=en) · [中文](https://elunvi.fun/games/kintsugi-mountain?lang=zh-Hans) |
+| 59 | **Kite Rider (风筝骑手)** | Sports (体育) | zh-Hans, en | [EN](https://elunvi.fun/games/kite-rider?lang=en) · [中文](https://elunvi.fun/games/kite-rider?lang=zh-Hans) |
+| 60 | **Lantern Vault (灯影地宫)** | Card games (卡牌) | en, zh-Hans | [EN](https://elunvi.fun/games/lantern-vault?lang=en) · [中文](https://elunvi.fun/games/lantern-vault?lang=zh-Hans) |
+| 61 | **Lanternfall (提灯远行 · Lanternfall)** | Role-playing (角色扮演) | en, zh-Hans | [EN](https://elunvi.fun/games/lanternfall?lang=en) · [中文](https://elunvi.fun/games/lanternfall?lang=zh-Hans) |
+| 62 | **Late Edition (晚报快讯 · Late Edition 纸折屋顶跑酷)** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/late-edition?lang=en) · [中文](https://elunvi.fun/games/late-edition?lang=zh-Hans) |
+| 63 | **Legend Journey (传奇之旅)** | Role-playing (角色扮演) | zh-Hans, en | [EN](https://elunvi.fun/games/legend-journey?lang=en) · [中文](https://elunvi.fun/games/legend-journey?lang=zh-Hans) |
+| 64 | **Lie Flat Defense (来躺平呀)** | Strategy (策略) | zh-Hans, en | [EN](https://elunvi.fun/games/lie-flat?lang=en) · [中文](https://elunvi.fun/games/lie-flat?lang=zh-Hans) |
+| 65 | **Little City (手绘小城)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/little-city?lang=en) · [中文](https://elunvi.fun/games/little-city?lang=zh-Hans) |
+| 66 | **Living Trees: 40,000 Leaves (林间风语 · 四万叶片风动)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/living-trees?lang=en) · [中文](https://elunvi.fun/games/living-trees?lang=zh-Hans) |
+| 67 | **Low Sun (低日速降 · Low Sun)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/lowsun?lang=en) · [中文](https://elunvi.fun/games/lowsun?lang=zh-Hans) |
+| 68 | **Lumen Net (织光网络)** | Puzzle (益智解谜) | en, zh-Hans, zh-Hant | [EN](https://elunvi.fun/games/net?lang=en) · [中文](https://elunvi.fun/games/net?lang=zh-Hans) |
+| 69 | **MARUGORI · Ice Ball Carving (削圆冰 · 手工凿冰球)** | Simulation (模拟经营) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/marugori-ice?lang=en) · [中文](https://elunvi.fun/games/marugori-ice?lang=zh-Hans) |
+| 70 | **Meridian Motorsport (子午线竞速)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/meridian-race?lang=en) · [中文](https://elunvi.fun/games/meridian-race?lang=zh-Hans) |
+| 71 | **Mirror Sea (镜海)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/mirror-sea?lang=en) · [中文](https://elunvi.fun/games/mirror-sea?lang=zh-Hans) |
+| 72 | **Mossmere · A Living Miniature (苔湖镇 · 微缩城邦生态)** | Simulation (模拟经营) | en, zh-Hans | [EN](https://elunvi.fun/games/mossmere?lang=en) · [中文](https://elunvi.fun/games/mossmere?lang=zh-Hans) |
+| 73 | **Night Alley Dash 5000 (霓虹夜街狂奔 · 5000米大逃亡)** | Action (动作) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/night-alley-dash?lang=en) · [中文](https://elunvi.fun/games/night-alley-dash?lang=zh-Hans) |
+| 74 | **Night Voltage (夜电街球)** | Sports (体育) | zh-Hans, en | [EN](https://elunvi.fun/games/night-voltage?lang=en) · [中文](https://elunvi.fun/games/night-voltage?lang=zh-Hans) |
+| 75 | **NightClub: Drift & Speed (夜城漂移 · NightClub: Drift & Speed)** | Racing (竞速) | zh-Hans, en, es, fr, hi, pl | [EN](https://elunvi.fun/games/nightclub-driftspeed?lang=en) · [中文](https://elunvi.fun/games/nightclub-driftspeed?lang=zh-Hans) |
+| 76 | **Nightward (守夜人 · Nightward)** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/nightward?lang=en) · [中文](https://elunvi.fun/games/nightward?lang=zh-Hans) |
+| 77 | **NIJIMIX ニジミックス** | Puzzle (益智解谜) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/nijimix?lang=en) · [中文](https://elunvi.fun/games/nijimix?lang=zh-Hans) |
+| 78 | **No Far Shore (没有对岸)** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/no-far-shore?lang=en) · [中文](https://elunvi.fun/games/no-far-shore?lang=zh-Hans) |
+| 79 | **One Stroke Beads (一笔连珠)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/one-stroke-beads?lang=en) · [中文](https://elunvi.fun/games/one-stroke-beads?lang=zh-Hans) |
+| 80 | **OpenShanshui: Ink Peaks Flight (飞越水墨山水 · OpenShanshui)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/openshanshui?lang=en) · [中文](https://elunvi.fun/games/openshanshui?lang=zh-Hans) |
+| 81 | **Paper Dragon (纸龙穿峡)** | Arcade (街机) | zh-Hans, en | [EN](https://elunvi.fun/games/paper-dragon?lang=en) · [中文](https://elunvi.fun/games/paper-dragon?lang=zh-Hans) |
+| 82 | **Paper Moon Stairs (纸灯登月)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/paper-moon-stairs?lang=en) · [中文](https://elunvi.fun/games/paper-moon-stairs?lang=zh-Hans) |
+| 83 | **Paper Squadron (纸上飞机大战)** | Shooter (射击) | zh-Hans, en | [EN](https://elunvi.fun/games/plane-battle?lang=en) · [中文](https://elunvi.fun/games/plane-battle?lang=zh-Hans) |
+| 84 | **Papertrails (纸境漫游 · Papertrails)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/papertrails?lang=en) · [中文](https://elunvi.fun/games/papertrails?lang=zh-Hans) |
+| 85 | **Petal Pals (花原伙伴 · Petal Pals)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/petal-pals?lang=en) · [中文](https://elunvi.fun/games/petal-pals?lang=zh-Hans) |
+| 86 | **Petit Goal (街头小球王 · Petit Goal)** | Sports (体育) | zh-Hans, en, fr | [EN](https://elunvi.fun/games/petit-goal?lang=en) · [中文](https://elunvi.fun/games/petit-goal?lang=zh-Hans) |
+| 87 | **Ply2D Voxel Drift (2.5D 像素保时捷漂移)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/ply2d-drift?lang=en) · [中文](https://elunvi.fun/games/ply2d-drift?lang=zh-Hans) |
+| 88 | **Pocket Aces (Pocket Aces · 口袋牌队)** | Card games (卡牌) | zh-Hans, en | [EN](https://elunvi.fun/games/pocket-aces?lang=en) · [中文](https://elunvi.fun/games/pocket-aces?lang=zh-Hans) |
+| 89 | **Porcelain Balance Dash (极速踩稳大挑战 · 和风平衡跑)** | Arcade (街机) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/porcelain-balance-dash?lang=en) · [中文](https://elunvi.fun/games/porcelain-balance-dash?lang=zh-Hans) |
+| 90 | **Presence While Shampooing (洗发水的气息 · 深夜浴室恐怖)** | Adventure (冒险) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/shampoo-no-kehai?lang=en) · [中文](https://elunvi.fun/games/shampoo-no-kehai?lang=zh-Hans) |
+| 91 | **Prism Carom (琉璃弹珠)** | Puzzle (益智解谜) | en, zh-Hans | [EN](https://elunvi.fun/games/prism-carom?lang=en) · [中文](https://elunvi.fun/games/prism-carom?lang=zh-Hans) |
+| 92 | **Prism Fall (晶簇消除)** | Puzzle (益智解谜) | en, zh-Hans, zh-Hant | [EN](https://elunvi.fun/games/same-game?lang=en) · [中文](https://elunvi.fun/games/same-game?lang=zh-Hans) |
+| 93 | **Put Your Phone Down · Focus Bear (放下手机 · 小熊专注陪伴)** | Simulation (模拟经营) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/put-your-phone-down?lang=en) · [中文](https://elunvi.fun/games/put-your-phone-down?lang=zh-Hans) |
+| 94 | **Roadster: Cybercity Run (Roadster · 飞跃巨城)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/roadster?lang=en) · [中文](https://elunvi.fun/games/roadster?lang=zh-Hans) |
+| 95 | **Rust Bloom (铁锈花园)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/rust-bloom?lang=en) · [中文](https://elunvi.fun/games/rust-bloom?lang=zh-Hans) |
+| 96 | **Save the Dog (救救狗狗)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/save-the-dog?lang=en) · [中文](https://elunvi.fun/games/save-the-dog?lang=zh-Hans) |
+| 97 | **Shower Rhythm Prank (听声掩护大作战 · 水声节奏)** | Arcade (街机) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/shower-rhythm-prank?lang=en) · [中文](https://elunvi.fun/games/shower-rhythm-prank?lang=zh-Hans) |
+| 98 | **Sky Library (天穹书海)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/sky-library?lang=en) · [中文](https://elunvi.fun/games/sky-library?lang=zh-Hans) |
+| 99 | **Sky Raiders: Metal Storm HD (天空掠袭者 · 金属风暴 HD)** | Shooter (射击) | zh-Hans, en | [EN](https://elunvi.fun/games/sky-raiders?lang=en) · [中文](https://elunvi.fun/games/sky-raiders?lang=zh-Hans) |
+| 100 | **Skyfarer (鲸背信使)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/skyfarer?lang=en) · [中文](https://elunvi.fun/games/skyfarer?lang=zh-Hans) |
+| 101 | **Skyhook Rescue (风暴空援)** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/skyhook-rescue?lang=en) · [中文](https://elunvi.fun/games/skyhook-rescue?lang=zh-Hans) |
+| 102 | **Sleep Until the Interview! (赖床到面试前一秒)** | Arcade (街机) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/sleep-till-interview?lang=en) · [中文](https://elunvi.fun/games/sleep-till-interview?lang=zh-Hans) |
+| 103 | **Slingsong (星弦飞跃 · Slingsong)** | Arcade (街机) | en, zh-Hans | [EN](https://elunvi.fun/games/slingsong?lang=en) · [中文](https://elunvi.fun/games/slingsong?lang=zh-Hans) |
+| 104 | **Snow Globe (雪境翻转)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/snow-globe?lang=en) · [中文](https://elunvi.fun/games/snow-globe?lang=zh-Hans) |
+| 105 | **Snowball Village (雪球村 · 冰雪滚雪球)** | Arcade (街机) | zh-Hans, en | [EN](https://elunvi.fun/games/snowball-village?lang=en) · [中文](https://elunvi.fun/games/snowball-village?lang=zh-Hans) |
+| 106 | **Snowball · Winter Night (雪球 · 冬夜)** | Arcade (街机) | zh-Hans, en | [EN](https://elunvi.fun/games/snowball?lang=en) · [中文](https://elunvi.fun/games/snowball?lang=zh-Hans) |
+| 107 | **Soulforge (灵魂锻炉)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/soulforge?lang=en) · [中文](https://elunvi.fun/games/soulforge?lang=zh-Hans) |
+| 108 | **Space Mower (小行星割草机)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/space-mower?lang=en) · [中文](https://elunvi.fun/games/space-mower?lang=zh-Hans) |
+| 109 | **Stained Glass (彩窗之光)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/stained-glass?lang=en) · [中文](https://elunvi.fun/games/stained-glass?lang=zh-Hans) |
+| 110 | **Starfall (星陨战纪 · Starfall)** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/xingyun-moba?lang=en) · [中文](https://elunvi.fun/games/xingyun-moba?lang=zh-Hans) |
+| 111 | **Starlight Train (星夜列车)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/starlight-train?lang=en) · [中文](https://elunvi.fun/games/starlight-train?lang=zh-Hans) |
+| 112 | **Starwatch (星哨塔防 · Starwatch)** | Tower defense (塔防) | zh-Hans, en | [EN](https://elunvi.fun/games/starwatch?lang=en) · [中文](https://elunvi.fun/games/starwatch?lang=zh-Hans) |
+| 113 | **Stick & Steel** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/stick-steel?lang=en) · [中文](https://elunvi.fun/games/stick-steel?lang=zh-Hans) |
+| 114 | **Storm Surfer (风暴冲浪)** | Sports (体育) | zh-Hans, en | [EN](https://elunvi.fun/games/storm-surfer?lang=en) · [中文](https://elunvi.fun/games/storm-surfer?lang=zh-Hans) |
+| 115 | **STORM: First Lightning (雷霆空战 · STORM)** | Shooter (射击) | zh-Hans, en | [EN](https://elunvi.fun/games/storm?lang=en) · [中文](https://elunvi.fun/games/storm?lang=zh-Hans) |
+| 116 | **Sunflower Silhouette (向日葵剪影)** | Platformer (平台跳跃) | zh-Hans, en | [EN](https://elunvi.fun/games/sunflower-silhouette?lang=en) · [中文](https://elunvi.fun/games/sunflower-silhouette?lang=zh-Hans) |
+| 117 | **Sunshine Train Battle (晴空列车激战)** | Shooter (射击) | zh-Hans, en | [EN](https://elunvi.fun/games/sunshine-train-battle?lang=en) · [中文](https://elunvi.fun/games/sunshine-train-battle?lang=zh-Hans) |
+| 118 | **Survive 100 Days (求生100天)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/survive-100?lang=en) · [中文](https://elunvi.fun/games/survive-100?lang=zh-Hans) |
+| 119 | **The 50th Floor · Last Elevator (最后一部电梯 · 50层求生抉择)** | Strategy (策略) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/fiftieth-floor?lang=en) · [中文](https://elunvi.fun/games/fiftieth-floor?lang=zh-Hans) |
+| 120 | **The Kill Line (斩杀线)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/zhanshaxian?lang=en) · [中文](https://elunvi.fun/games/zhanshaxian?lang=zh-Hans) |
+| 121 | **THIMBLE KNIGHTS: Animal Card Battle (顶针骑士团 · 动物卡牌对战)** | Card games (卡牌) | zh-Hans, en | [EN](https://elunvi.fun/games/thimble-knights?lang=en) · [中文](https://elunvi.fun/games/thimble-knights?lang=zh-Hans) |
+| 122 | **Three Inches Tall (三英寸高 · 迷你厨房赛车)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/three-inches-tall?lang=en) · [中文](https://elunvi.fun/games/three-inches-tall?lang=zh-Hans) |
+| 123 | **Three Kingdoms Puzzles (三国解谜)** | Puzzle (益智解谜) | zh-Hans, en | [EN](https://elunvi.fun/games/three-kingdoms?lang=en) · [中文](https://elunvi.fun/games/three-kingdoms?lang=zh-Hans) |
+| 124 | **Tidebound (珊瑚航海记)** | Adventure (冒险) | en, zh-Hans | [EN](https://elunvi.fun/games/tidebound?lang=en) · [中文](https://elunvi.fun/games/tidebound?lang=zh-Hans) |
+| 125 | **Tiny Trail (荒野小径 · Tiny Trail 越野模拟器)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/tinytrail?lang=en) · [中文](https://elunvi.fun/games/tinytrail?lang=zh-Hans) |
+| 126 | **Tokyo Drift (东京漂移 · Tokyo Drift)** | Racing (竞速) | zh-Hans, en | [EN](https://elunvi.fun/games/tokyo-drift?lang=en) · [中文](https://elunvi.fun/games/tokyo-drift?lang=zh-Hans) |
+| 127 | **Train Painter (绘轨列车)** | Arcade (街机) | zh-Hans, en | [EN](https://elunvi.fun/games/train-painter?lang=en) · [中文](https://elunvi.fun/games/train-painter?lang=zh-Hans) |
+| 128 | **TSUCHIDAMA · Shiny Mud Ball (闪亮泥球 · 光泽抛光)** | Simulation (模拟经营) | zh-Hans, en, ja | [EN](https://elunvi.fun/games/tsuchidama-clay?lang=en) · [中文](https://elunvi.fun/games/tsuchidama-clay?lang=zh-Hans) |
+| 129 | **Uncle Wang’s Life (王大爷的生活)** | Simulation (模拟经营) | zh-Hans, en | [EN](https://elunvi.fun/games/uncle-wang-life?lang=en) · [中文](https://elunvi.fun/games/uncle-wang-life?lang=zh-Hans) |
+| 130 | **Voidlight (虚空之光 · Voidlight)** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/voidlight?lang=en) · [中文](https://elunvi.fun/games/voidlight?lang=zh-Hans) |
+| 131 | **Weird Invasion (诡异入侵)** | Action (动作) | zh-Hans, en | [EN](https://elunvi.fun/games/weird-invasion?lang=en) · [中文](https://elunvi.fun/games/weird-invasion?lang=zh-Hans) |
+| 132 | **Whale Song (幽蓝鲸歌)** | Adventure (冒险) | zh-Hans, en | [EN](https://elunvi.fun/games/whale-song?lang=en) · [中文](https://elunvi.fun/games/whale-song?lang=zh-Hans) |
+| 133 | **Zombie Attack (僵尸袭来)** | Tower defense (塔防) | zh-Hans (partial: en) | [EN](https://elunvi.fun/games/zombie-attack?lang=en) · [中文](https://elunvi.fun/games/zombie-attack?lang=zh-Hans) |
+| 134 | **Zombie Gunner (僵尸枪手)** | Shooter (射击) | zh-Hans, en | [EN](https://elunvi.fun/games/zombie-gunner?lang=en) · [中文](https://elunvi.fun/games/zombie-gunner?lang=zh-Hans) |
+| 135 | **Zombie Merge Defense (合成塔防打僵尸)** | Tower defense (塔防) | zh-Hans, en | [EN](https://elunvi.fun/games/zombie-merge-defense?lang=en) · [中文](https://elunvi.fun/games/zombie-merge-defense?lang=zh-Hans) |
 
 ## 3. Open-Source Browser Games (51) / 开源网页游戏（附 GitHub 上游仓库）
 
@@ -214,178 +220,219 @@
 | 50 | **UNDERRUN (UNDERRUN · 地下重启)** | Shooter (射击) | `desktop` | [phoboslab/underrun](https://github.com/phoboslab/underrun) | [EN](https://elunvi.fun/games/underrun?lang=en) · [中文](https://elunvi.fun/games/underrun?lang=zh-Hans) |
 | 51 | **Whale Song (幽蓝鲸歌)** | Adventure (冒险) | `desktop, mobile` | [lovisdotio/video-to-game](https://github.com/lovisdotio/video-to-game) | [EN](https://elunvi.fun/games/whale-song?lang=en) · [中文](https://elunvi.fun/games/whale-song?lang=zh-Hans) |
 
-## 4. Complete Instant-Play Directory (168 Games) / 完整即玩名录
+## 4. Complete Instant-Play Directory (209 Games) / 完整即玩名录
 
 | # | Game / 游戏名 | Genre / 类型 | Devices | In-Game Languages | Play Online |
 |---:|---|---|---|---|---|
 | 1 | **2.5D (天际荡绳 2.5D)** | Platformer (平台跳跃) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/two-point-five-d?lang=en) · [中文](https://elunvi.fun/games/two-point-five-d?lang=zh-Hans) |
 | 2 | **2048** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, zh-Hant, en, ja, ko, de, fr, es, pt-BR, it, ru, ar, hi, id, th, vi | [EN](https://elunvi.fun/games/2048?lang=en) · [中文](https://elunvi.fun/games/2048?lang=zh-Hans) |
 | 3 | **2048 Shoot and Merge (2048射击合成装修)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans | [EN](https://elunvi.fun/games/shoot-2048?lang=en) · [中文](https://elunvi.fun/games/shoot-2048?lang=zh-Hans) |
-| 4 | **5mm ABOVE · Micro-Aim Duel (瞄准 5 毫米上方 · 极限枪斗术)** | Action (动作) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/five-mm-above?lang=en) · [中文](https://elunvi.fun/games/five-mm-above?lang=zh-Hans) |
-| 5 | **A Dark Room (小黑屋)** | Adventure (冒险) | `desktop, mobile` | en, zh-Hans, zh-Hant | [EN](https://elunvi.fun/games/a-dark-room?lang=en) · [中文](https://elunvi.fun/games/a-dark-room?lang=zh-Hans) |
-| 6 | **Achroma** | Shooter (射击) | `desktop, mobile` | en, zh-Hans, zh-Hant, ja | [EN](https://elunvi.fun/games/achroma?lang=en) · [中文](https://elunvi.fun/games/achroma?lang=zh-Hans) |
-| 7 | **AI Match-3 Battle (AI 大乱斗 · 消消乐)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/ai-match3-battle?lang=en) · [中文](https://elunvi.fun/games/ai-match3-battle?lang=zh-Hans) |
-| 8 | **Ammara Learning Playground (阿玛拉益智乐园)** | Brain training (益智) | `desktop, mobile` | zh-Hans, en, ms | [EN](https://elunvi.fun/games/ammara-learning?lang=en) · [中文](https://elunvi.fun/games/ammara-learning?lang=zh-Hans) |
-| 9 | **Apex Rush (巅峰飞驰)** | Racing (竞速) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/apex-rush?lang=en) · [中文](https://elunvi.fun/games/apex-rush?lang=zh-Hans) |
-| 10 | **Autumn Wind (秋叶乘风)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/autumn-wind?lang=en) · [中文](https://elunvi.fun/games/autumn-wind?lang=zh-Hans) |
-| 11 | **Ball Blitz (一球炸屏)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/ball-blitz?lang=en) · [中文](https://elunvi.fun/games/ball-blitz?lang=zh-Hans) |
-| 12 | **Beach Footvolley (沙滩足排球)** | Sports (体育) | `desktop, mobile` | zh-Hans, en, pt-BR | [EN](https://elunvi.fun/games/futevolei?lang=en) · [中文](https://elunvi.fun/games/futevolei?lang=zh-Hans) |
-| 13 | **Bell Tower (金绳钟楼)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/bell-tower?lang=en) · [中文](https://elunvi.fun/games/bell-tower?lang=zh-Hans) |
-| 14 | **Bickering Brothers (怨种兄弟)** | Horde survival (割草生存) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/bickering-brothers?lang=en) · [中文](https://elunvi.fun/games/bickering-brothers?lang=zh-Hans) |
-| 15 | **Big Soccer (大足球派对 · Big Soccer)** | Sports (体育) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/big-soccer?lang=en) · [中文](https://elunvi.fun/games/big-soccer?lang=zh-Hans) |
-| 16 | **Birthday Guesser · Binary Oracle (你的生日，我来猜 · 心灵读数)** | Brain training (益智) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/tanjoubi-guess?lang=en) · [中文](https://elunvi.fun/games/tanjoubi-guess?lang=zh-Hans) |
-| 17 | **BLACKTIDE (黑潮：黑帆决斗)** | Action (动作) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/blacktide?lang=en) · [中文](https://elunvi.fun/games/blacktide?lang=zh-Hans) |
-| 18 | **Bonbon Rally (糖霜飞驰)** | Racing (竞速) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/bonbon-rally?lang=en) · [中文](https://elunvi.fun/games/bonbon-rally?lang=zh-Hans) |
-| 19 | **BOOM: 99-Bot Arena (爆弹大逃杀 · BOOM)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/boom?lang=en) · [中文](https://elunvi.fun/games/boom?lang=zh-Hans) |
-| 20 | **Bouncy Party (云端糖果乐园 · BOUNCY PARTY)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/bouncy-party?lang=en) · [中文](https://elunvi.fun/games/bouncy-party?lang=zh-Hans) |
-| 21 | **BrickGuard (积木防线)** | Tower defense (塔防) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/brickguard?lang=en) · [中文](https://elunvi.fun/games/brickguard?lang=zh-Hans) |
-| 22 | **Bubble Balloon (泡泡飞行记)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/bubble-balloon?lang=en) · [中文](https://elunvi.fun/games/bubble-balloon?lang=zh-Hans) |
-| 23 | **Cake Nappe · Frosting Master (蛋糕抹面 · 奶油匠人)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/cake-nappe?lang=en) · [中文](https://elunvi.fun/games/cake-nappe?lang=zh-Hans) |
-| 24 | **Calamity Survivors** | Horde survival (割草生存) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/calamity-survivors?lang=en) · [中文](https://elunvi.fun/games/calamity-survivors?lang=zh-Hans) |
-| 25 | **Candy Match (糖果消消乐)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/candy-match?lang=en) · [中文](https://elunvi.fun/games/candy-match?lang=zh-Hans) |
-| 26 | **Catch Pig (抓小猪)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/catch-pig?lang=en) · [中文](https://elunvi.fun/games/catch-pig?lang=zh-Hans) |
-| 27 | **Chalk Dodge · Classroom Reflex (躲避粉笔 · 课堂打盹大作战)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/chalk-dodge?lang=en) · [中文](https://elunvi.fun/games/chalk-dodge?lang=zh-Hans) |
-| 28 | **ChangFeng · Cloud Flight (长风 · 云海飞行)** | Simulation (模拟经营) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/changfeng?lang=en) · [中文](https://elunvi.fun/games/changfeng?lang=zh-Hans) |
-| 29 | **Charge Tank (战车向前冲)** | Strategy (策略) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/charge-tank?lang=en) · [中文](https://elunvi.fun/games/charge-tank?lang=zh-Hans) |
-| 30 | **Christmas Match (圣诞消消乐)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/christmas-match?lang=en) · [中文](https://elunvi.fun/games/christmas-match?lang=zh-Hans) |
-| 31 | **Cinderwake** | Horde survival (割草生存) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/cinderwake?lang=en) · [中文](https://elunvi.fun/games/cinderwake?lang=zh-Hans) |
-| 32 | **Cinderwatch (余烬守望)** | Tower defense (塔防) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/cinderwatch?lang=en) · [中文](https://elunvi.fun/games/cinderwatch?lang=zh-Hans) |
-| 33 | **Clockwork Heist (钟楼奇盗)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/clockwork-heist?lang=en) · [中文](https://elunvi.fun/games/clockwork-heist?lang=zh-Hans) |
-| 34 | **Covelet (潮汐小筑)** | Simulation (模拟经营) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/covelet?lang=en) · [中文](https://elunvi.fun/games/covelet?lang=zh-Hans) |
-| 35 | **CrossFire 3D: Transport Ship (运输船 · 穿越火线 3D)** | Shooter (射击) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/cf-ship?lang=en) · [中文](https://elunvi.fun/games/cf-ship?lang=zh-Hans) |
-| 36 | **Cute Sketch Morph (怎么画都会变成可爱的女孩)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/kawaii-oekaki?lang=en) · [中文](https://elunvi.fun/games/kawaii-oekaki?lang=zh-Hans) |
-| 37 | **Dawn Rekindled (长夜归火)** | Tower defense (塔防) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/dawn-rekindled?lang=en) · [中文](https://elunvi.fun/games/dawn-rekindled?lang=zh-Hans) |
-| 38 | **Dawnlings (晨光小灵 · Dawnlings)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/dawnlings?lang=en) · [中文](https://elunvi.fun/games/dawnlings?lang=zh-Hans) |
-| 39 | **DEAD END 319 · Risk Button (319 死局按钮 · 按一次 200 万)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/dead-end-319?lang=en) · [中文](https://elunvi.fun/games/dead-end-319?lang=zh-Hans) |
-| 40 | **Dead End Drive** | Shooter (射击) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/dead-end-drive?lang=en) · [中文](https://elunvi.fun/games/dead-end-drive?lang=zh-Hans) |
-| 41 | **Dragon Ball: Seven-Star Adventure (龙珠 · 七星冒险)** | Action (动作) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/dragon-seven-stars?lang=en) · [中文](https://elunvi.fun/games/dragon-seven-stars?lang=zh-Hans) |
-| 42 | **Dragon Shooter (打了个龙)** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/dragon?lang=en) · [中文](https://elunvi.fun/games/dragon?lang=zh-Hans) |
-| 43 | **Draw Water Glass (画线水杯)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/draw-water-glass?lang=en) · [中文](https://elunvi.fun/games/draw-water-glass?lang=zh-Hans) |
-| 44 | **Dune Surfer (沙丘滑手)** | Sports (体育) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/dune-surfer?lang=en) · [中文](https://elunvi.fun/games/dune-surfer?lang=zh-Hans) |
-| 45 | **EBB: A Droplet’s Journey (EBB：水滴奇旅)** | Platformer (平台跳跃) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/ebb?lang=en) · [中文](https://elunvi.fun/games/ebb?lang=zh-Hans) |
-| 46 | **ECHO: The Atrium (回响中庭 · 时空镜像解谜)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/echo-play?lang=en) · [中文](https://elunvi.fun/games/echo-play?lang=zh-Hans) |
-| 47 | **Ember Freight (余烬货运线)** | Strategy (策略) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/ember-freight?lang=en) · [中文](https://elunvi.fun/games/ember-freight?lang=zh-Hans) |
-| 48 | **Ember Path (余烬之路)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/ember-path?lang=en) · [中文](https://elunvi.fun/games/ember-path?lang=zh-Hans) |
-| 49 | **Emberfall (余烬陨落)** | Role-playing (角色扮演) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/emberfall?lang=en) · [中文](https://elunvi.fun/games/emberfall?lang=zh-Hans) |
-| 50 | **Emberwalker (余烬行者)** | Horde survival (割草生存) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/emberwalker?lang=en) · [中文](https://elunvi.fun/games/emberwalker?lang=zh-Hans) |
-| 51 | **Everything Eater (万物吞噬)** | Arcade (街机) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/everything-eater?lang=en) · [中文](https://elunvi.fun/games/everything-eater?lang=zh-Hans) |
-| 52 | **Fabled Revolutions** | Action (动作) | `desktop` | en, zh-Hans | [EN](https://elunvi.fun/games/fabled-revolutions?lang=en) · [中文](https://elunvi.fun/games/fabled-revolutions?lang=zh-Hans) |
-| 53 | **Face Makeover Simulator 3D (全脸化妆模拟器 · 3D 变装工坊)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/face-makeover?lang=en) · [中文](https://elunvi.fun/games/face-makeover?lang=zh-Hans) |
-| 54 | **Find the Raden · Craft Puzzle (寻找螺钿 · 漆器纹样挑错)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/raden-puzzle?lang=en) · [中文](https://elunvi.fun/games/raden-puzzle?lang=zh-Hans) |
-| 55 | **FLUFF · Wash the Plushie (清洗毛绒玩偶 · FLUFF 舒压洗护)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/fluff-wash?lang=en) · [中文](https://elunvi.fun/games/fluff-wash?lang=zh-Hans) |
-| 56 | **Fog Shepherd (雾林引鹿)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/fog-shepherd?lang=en) · [中文](https://elunvi.fun/games/fog-shepherd?lang=zh-Hans) |
-| 57 | **Frontier Atlas (边境舆图)** | Strategy (策略) | `desktop, mobile` | en, zh-Hans | [EN](https://elunvi.fun/games/frontier-atlas?lang=en) · [中文](https://elunvi.fun/games/frontier-atlas?lang=zh-Hans) |
-| 58 | **Glass Greenhouse (云端玻璃花房)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/glass-greenhouse?lang=en) · [中文](https://elunvi.fun/games/glass-greenhouse?lang=zh-Hans) |
-| 59 | **God Simulator (上帝模拟器)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/god-simulator?lang=en) · [中文](https://elunvi.fun/games/god-simulator?lang=zh-Hans) |
-| 60 | **Grandma’s Penghu Bay (外婆澎湖湾)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/grandmas-penghu-bay?lang=en) · [中文](https://elunvi.fun/games/grandmas-penghu-bay?lang=zh-Hans) |
-| 61 | **Great Powers RTS (大国崛起 · 雪岭入海)** | Strategy (策略) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/great-powers-rts?lang=en) · [中文](https://elunvi.fun/games/great-powers-rts?lang=zh-Hans) |
-| 62 | **GYAKUSHIN · Push the Lead Back (倒插铅芯 · 按芯还原)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/gyakushin-pen?lang=en) · [中文](https://elunvi.fun/games/gyakushin-pen?lang=zh-Hans) |
-| 63 | **Hex Fragments (六角碎片拼图)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/hex-fragments?lang=en) · [中文](https://elunvi.fun/games/hex-fragments?lang=zh-Hans) |
-| 64 | **Horde Bowl 3D (狂潮保龄 3D)** | Horde survival (割草生存) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/horde-bowl?lang=en) · [中文](https://elunvi.fun/games/horde-bowl?lang=zh-Hans) |
-| 65 | **Hourglass (沙漏行旅)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/hourglass?lang=en) · [中文](https://elunvi.fun/games/hourglass?lang=zh-Hans) |
-| 66 | **HyperRogue (HyperRogue · 曲境探险)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/hyperrogue?lang=en) · [中文](https://elunvi.fun/games/hyperrogue?lang=zh-Hans) |
-| 67 | **Ink Fox (墨狐)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/ink-fox?lang=en) · [中文](https://elunvi.fun/games/ink-fox?lang=zh-Hans) |
-| 68 | **INKWAVE · Turf Riot** | Shooter (射击) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/inkwave?lang=en) · [中文](https://elunvi.fun/games/inkwave?lang=zh-Hans) |
-| 69 | **Isleward (浮岛守望)** | Tower defense (塔防) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/isleward?lang=en) · [中文](https://elunvi.fun/games/isleward?lang=zh-Hans) |
-| 70 | **Jellyworks (软糖工厂 · Jellyworks)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/jellyworks?lang=en) · [中文](https://elunvi.fun/games/jellyworks?lang=zh-Hans) |
-| 71 | **Jungle Jetboat Jump (丛林快艇：跃峡)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/jungle-jetboat-jump?lang=en) · [中文](https://elunvi.fun/games/jungle-jetboat-jump?lang=zh-Hans) |
-| 72 | **Kartboard (纸板卡丁车 · Kartboard)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/kartboard?lang=en) · [中文](https://elunvi.fun/games/kartboard?lang=zh-Hans) |
-| 73 | **KERAUNOS** | Shooter (射击) | `desktop` | zh-Hans, en, ja (partial: zh-Hant, ko, es, fr, de, pt-BR) | [EN](https://elunvi.fun/games/keraunos?lang=en) · [中文](https://elunvi.fun/games/keraunos?lang=zh-Hans) |
-| 74 | **Kintsugi Mountain (金缮山)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/kintsugi-mountain?lang=en) · [中文](https://elunvi.fun/games/kintsugi-mountain?lang=zh-Hans) |
-| 75 | **Kite Rider (风筝骑手)** | Sports (体育) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/kite-rider?lang=en) · [中文](https://elunvi.fun/games/kite-rider?lang=zh-Hans) |
-| 76 | **Lantern Vault (灯影地宫)** | Card games (卡牌) | `desktop, mobile` | en, zh-Hans | [EN](https://elunvi.fun/games/lantern-vault?lang=en) · [中文](https://elunvi.fun/games/lantern-vault?lang=zh-Hans) |
-| 77 | **Lanternfall (提灯远行 · Lanternfall)** | Role-playing (角色扮演) | `desktop, mobile` | en, zh-Hans | [EN](https://elunvi.fun/games/lanternfall?lang=en) · [中文](https://elunvi.fun/games/lanternfall?lang=zh-Hans) |
-| 78 | **Last Rail (末日移动堡垒)** | Tower defense (塔防) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/last-rail?lang=en) · [中文](https://elunvi.fun/games/last-rail?lang=zh-Hans) |
-| 79 | **Legend Journey (传奇之旅)** | Role-playing (角色扮演) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/legend-journey?lang=en) · [中文](https://elunvi.fun/games/legend-journey?lang=zh-Hans) |
-| 80 | **Lie Flat Defense (来躺平呀)** | Strategy (策略) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/lie-flat?lang=en) · [中文](https://elunvi.fun/games/lie-flat?lang=zh-Hans) |
-| 81 | **Little City (手绘小城)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/little-city?lang=en) · [中文](https://elunvi.fun/games/little-city?lang=zh-Hans) |
-| 82 | **Living Trees: 40,000 Leaves (林间风语 · 四万叶片风动)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/living-trees?lang=en) · [中文](https://elunvi.fun/games/living-trees?lang=zh-Hans) |
-| 83 | **Lumen Net (织光网络)** | Puzzle (益智解谜) | `desktop, mobile` | en, zh-Hans, zh-Hant | [EN](https://elunvi.fun/games/net?lang=en) · [中文](https://elunvi.fun/games/net?lang=zh-Hans) |
-| 84 | **Mario Rogue (马里奥肉鸽冒险)** | Platformer (平台跳跃) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/astra-mario?lang=en) · [中文](https://elunvi.fun/games/astra-mario?lang=zh-Hans) |
-| 85 | **MARUGORI · Ice Ball Carving (削圆冰 · 手工凿冰球)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/marugori-ice?lang=en) · [中文](https://elunvi.fun/games/marugori-ice?lang=zh-Hans) |
-| 86 | **Melon Ops (碎瓜行动)** | Shooter (射击) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/melon-ops?lang=en) · [中文](https://elunvi.fun/games/melon-ops?lang=zh-Hans) |
-| 87 | **Meridian Motorsport (子午线竞速)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/meridian-race?lang=en) · [中文](https://elunvi.fun/games/meridian-race?lang=zh-Hans) |
-| 88 | **Mirror Sea (镜海)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/mirror-sea?lang=en) · [中文](https://elunvi.fun/games/mirror-sea?lang=zh-Hans) |
-| 89 | **Misty Mountain Gate (雾隐山门 · 苍梧卷)** | Action (动作) | `desktop` | zh-Hans (partial: en) | [EN](https://elunvi.fun/games/wuyin-shanmen?lang=en) · [中文](https://elunvi.fun/games/wuyin-shanmen?lang=zh-Hans) |
-| 90 | **Mossmere · A Living Miniature (苔湖镇 · 微缩城邦生态)** | Simulation (模拟经营) | `desktop, mobile` | en, zh-Hans | [EN](https://elunvi.fun/games/mossmere?lang=en) · [中文](https://elunvi.fun/games/mossmere?lang=zh-Hans) |
-| 91 | **Myriad Swords (万剑归宗)** | Horde survival (割草生存) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/wanjian-guizong?lang=en) · [中文](https://elunvi.fun/games/wanjian-guizong?lang=zh-Hans) |
-| 92 | **Night Alley Dash 5000 (霓虹夜街狂奔 · 5000米大逃亡)** | Action (动作) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/night-alley-dash?lang=en) · [中文](https://elunvi.fun/games/night-alley-dash?lang=zh-Hans) |
-| 93 | **Night Voltage (夜电街球)** | Sports (体育) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/night-voltage?lang=en) · [中文](https://elunvi.fun/games/night-voltage?lang=zh-Hans) |
-| 94 | **NightClub: Drift & Speed (夜城漂移 · NightClub: Drift & Speed)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en, es, fr, hi, pl | [EN](https://elunvi.fun/games/nightclub-driftspeed?lang=en) · [中文](https://elunvi.fun/games/nightclub-driftspeed?lang=zh-Hans) |
-| 95 | **Nightward (守夜人 · Nightward)** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/nightward?lang=en) · [中文](https://elunvi.fun/games/nightward?lang=zh-Hans) |
-| 96 | **NIJIMIX ニジミックス** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/nijimix?lang=en) · [中文](https://elunvi.fun/games/nijimix?lang=zh-Hans) |
-| 97 | **No Far Shore (没有对岸)** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/no-far-shore?lang=en) · [中文](https://elunvi.fun/games/no-far-shore?lang=zh-Hans) |
-| 98 | **One Stroke Beads (一笔连珠)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/one-stroke-beads?lang=en) · [中文](https://elunvi.fun/games/one-stroke-beads?lang=zh-Hans) |
-| 99 | **OpenShanshui: Ink Peaks Flight (飞越水墨山水 · OpenShanshui)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/openshanshui?lang=en) · [中文](https://elunvi.fun/games/openshanshui?lang=zh-Hans) |
-| 100 | **OpenTTD (OpenTTD · 运输大亨)** | Simulation (模拟经营) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/openttd?lang=en) · [中文](https://elunvi.fun/games/openttd?lang=zh-Hans) |
-| 101 | **Paper Dragon (纸龙穿峡)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/paper-dragon?lang=en) · [中文](https://elunvi.fun/games/paper-dragon?lang=zh-Hans) |
-| 102 | **Paper Moon Stairs (纸灯登月)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/paper-moon-stairs?lang=en) · [中文](https://elunvi.fun/games/paper-moon-stairs?lang=zh-Hans) |
-| 103 | **Paper Squadron (纸上飞机大战)** | Shooter (射击) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/plane-battle?lang=en) · [中文](https://elunvi.fun/games/plane-battle?lang=zh-Hans) |
-| 104 | **Papertrails (纸境漫游 · Papertrails)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/papertrails?lang=en) · [中文](https://elunvi.fun/games/papertrails?lang=zh-Hans) |
-| 105 | **Petal Pals (花原伙伴 · Petal Pals)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/petal-pals?lang=en) · [中文](https://elunvi.fun/games/petal-pals?lang=zh-Hans) |
-| 106 | **Petit Goal (街头小球王 · Petit Goal)** | Sports (体育) | `desktop, mobile` | zh-Hans, en, fr | [EN](https://elunvi.fun/games/petit-goal?lang=en) · [中文](https://elunvi.fun/games/petit-goal?lang=zh-Hans) |
-| 107 | **Ply2D Voxel Drift (2.5D 像素保时捷漂移)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/ply2d-drift?lang=en) · [中文](https://elunvi.fun/games/ply2d-drift?lang=zh-Hans) |
-| 108 | **Pocket Aces (Pocket Aces · 口袋牌队)** | Card games (卡牌) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/pocket-aces?lang=en) · [中文](https://elunvi.fun/games/pocket-aces?lang=zh-Hans) |
-| 109 | **Porcelain Balance Dash (极速踩稳大挑战 · 和风平衡跑)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/porcelain-balance-dash?lang=en) · [中文](https://elunvi.fun/games/porcelain-balance-dash?lang=zh-Hans) |
-| 110 | **Power Rally (超能网球)** | Sports (体育) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/power-rally?lang=en) · [中文](https://elunvi.fun/games/power-rally?lang=zh-Hans) |
-| 111 | **Presence While Shampooing (洗发水的气息 · 深夜浴室恐怖)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/shampoo-no-kehai?lang=en) · [中文](https://elunvi.fun/games/shampoo-no-kehai?lang=zh-Hans) |
-| 112 | **Prism Carom (琉璃弹珠)** | Puzzle (益智解谜) | `desktop, mobile` | en, zh-Hans | [EN](https://elunvi.fun/games/prism-carom?lang=en) · [中文](https://elunvi.fun/games/prism-carom?lang=zh-Hans) |
-| 113 | **Prism Fall (晶簇消除)** | Puzzle (益智解谜) | `desktop, mobile` | en, zh-Hans, zh-Hant | [EN](https://elunvi.fun/games/same-game?lang=en) · [中文](https://elunvi.fun/games/same-game?lang=zh-Hans) |
-| 114 | **Put Your Phone Down · Focus Bear (放下手机 · 小熊专注陪伴)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/put-your-phone-down?lang=en) · [中文](https://elunvi.fun/games/put-your-phone-down?lang=zh-Hans) |
-| 115 | **Roadster: Cybercity Run (Roadster · 飞跃巨城)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/roadster?lang=en) · [中文](https://elunvi.fun/games/roadster?lang=zh-Hans) |
-| 116 | **Rust Bloom (铁锈花园)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/rust-bloom?lang=en) · [中文](https://elunvi.fun/games/rust-bloom?lang=zh-Hans) |
-| 117 | **Saltline (盐线港区 · Saltline)** | Shooter (射击) | `desktop` | en, zh-Hans | [EN](https://elunvi.fun/games/saltline?lang=en) · [中文](https://elunvi.fun/games/saltline?lang=zh-Hans) |
-| 118 | **Save the Dog (救救狗狗)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/save-the-dog?lang=en) · [中文](https://elunvi.fun/games/save-the-dog?lang=zh-Hans) |
-| 119 | **Shower Rhythm Prank (听声掩护大作战 · 水声节奏)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/shower-rhythm-prank?lang=en) · [中文](https://elunvi.fun/games/shower-rhythm-prank?lang=zh-Hans) |
-| 120 | **SHUTO / EDENFALL (首都高：伊甸陨落)** | Racing (竞速) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/shuto-edenfall?lang=en) · [中文](https://elunvi.fun/games/shuto-edenfall?lang=zh-Hans) |
-| 121 | **SIEGE** | Shooter (射击) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/siege?lang=en) · [中文](https://elunvi.fun/games/siege?lang=zh-Hans) |
-| 122 | **Sky Library (天穹书海)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/sky-library?lang=en) · [中文](https://elunvi.fun/games/sky-library?lang=zh-Hans) |
-| 123 | **Sky Raiders: Metal Storm HD (天空掠袭者 · 金属风暴 HD)** | Shooter (射击) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/sky-raiders?lang=en) · [中文](https://elunvi.fun/games/sky-raiders?lang=zh-Hans) |
-| 124 | **Sky Reach: Deep-Field Survey (Sky Reach：深空勘探)** | Adventure (冒险) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/sky-reach?lang=en) · [中文](https://elunvi.fun/games/sky-reach?lang=zh-Hans) |
-| 125 | **Skybreak (苍穹破晓)** | Shooter (射击) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/skybreak?lang=en) · [中文](https://elunvi.fun/games/skybreak?lang=zh-Hans) |
-| 126 | **Skyfarer (鲸背信使)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/skyfarer?lang=en) · [中文](https://elunvi.fun/games/skyfarer?lang=zh-Hans) |
-| 127 | **Skyhook Rescue (风暴空援)** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/skyhook-rescue?lang=en) · [中文](https://elunvi.fun/games/skyhook-rescue?lang=zh-Hans) |
-| 128 | **Sleep Until the Interview! (赖床到面试前一秒)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/sleep-till-interview?lang=en) · [中文](https://elunvi.fun/games/sleep-till-interview?lang=zh-Hans) |
-| 129 | **Slingsong (星弦飞跃 · Slingsong)** | Arcade (街机) | `desktop, mobile` | en, zh-Hans | [EN](https://elunvi.fun/games/slingsong?lang=en) · [中文](https://elunvi.fun/games/slingsong?lang=zh-Hans) |
-| 130 | **Snow Globe (雪境翻转)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/snow-globe?lang=en) · [中文](https://elunvi.fun/games/snow-globe?lang=zh-Hans) |
-| 131 | **Snowball · Winter Night (雪球 · 冬夜)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/snowball?lang=en) · [中文](https://elunvi.fun/games/snowball?lang=zh-Hans) |
-| 132 | **Soulforge (灵魂锻炉)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/soulforge?lang=en) · [中文](https://elunvi.fun/games/soulforge?lang=zh-Hans) |
-| 133 | **Space Mower (小行星割草机)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/space-mower?lang=en) · [中文](https://elunvi.fun/games/space-mower?lang=zh-Hans) |
-| 134 | **Stained Glass (彩窗之光)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/stained-glass?lang=en) · [中文](https://elunvi.fun/games/stained-glass?lang=zh-Hans) |
-| 135 | **Starfall (星陨战纪 · Starfall)** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/xingyun-moba?lang=en) · [中文](https://elunvi.fun/games/xingyun-moba?lang=zh-Hans) |
-| 136 | **Starglade (星林穹域)** | Action (动作) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/starglade-astra?lang=en) · [中文](https://elunvi.fun/games/starglade-astra?lang=zh-Hans) |
-| 137 | **Starlight Train (星夜列车)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/starlight-train?lang=en) · [中文](https://elunvi.fun/games/starlight-train?lang=zh-Hans) |
-| 138 | **Starwatch (星哨塔防 · Starwatch)** | Tower defense (塔防) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/starwatch?lang=en) · [中文](https://elunvi.fun/games/starwatch?lang=zh-Hans) |
-| 139 | **Stick & Steel** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/stick-steel?lang=en) · [中文](https://elunvi.fun/games/stick-steel?lang=zh-Hans) |
-| 140 | **Storm Surfer (风暴冲浪)** | Sports (体育) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/storm-surfer?lang=en) · [中文](https://elunvi.fun/games/storm-surfer?lang=zh-Hans) |
-| 141 | **STORM: First Lightning (雷霆空战 · STORM)** | Shooter (射击) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/storm?lang=en) · [中文](https://elunvi.fun/games/storm?lang=zh-Hans) |
-| 142 | **Sunflower Silhouette (向日葵剪影)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/sunflower-silhouette?lang=en) · [中文](https://elunvi.fun/games/sunflower-silhouette?lang=zh-Hans) |
-| 143 | **Sunny Isles (晴屿物语)** | Puzzle (益智解谜) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/sunny-isles?lang=en) · [中文](https://elunvi.fun/games/sunny-isles?lang=zh-Hans) |
-| 144 | **Sunshine Train Battle (晴空列车激战)** | Shooter (射击) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/sunshine-train-battle?lang=en) · [中文](https://elunvi.fun/games/sunshine-train-battle?lang=zh-Hans) |
-| 145 | **Survive 100 Days (求生100天)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/survive-100?lang=en) · [中文](https://elunvi.fun/games/survive-100?lang=zh-Hans) |
-| 146 | **The 50th Floor · Last Elevator (最后一部电梯 · 50层求生抉择)** | Strategy (策略) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/fiftieth-floor?lang=en) · [中文](https://elunvi.fun/games/fiftieth-floor?lang=zh-Hans) |
-| 147 | **The Adventures of Captain Callisto (卡利斯托队长历险记)** | Platformer (平台跳跃) | `desktop` | en, zh-Hans | [EN](https://elunvi.fun/games/captain-callisto?lang=en) · [中文](https://elunvi.fun/games/captain-callisto?lang=zh-Hans) |
-| 148 | **The Kill Line (斩杀线)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/zhanshaxian?lang=en) · [中文](https://elunvi.fun/games/zhanshaxian?lang=zh-Hans) |
-| 149 | **The Long Silence** | Adventure (冒险) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/the-long-silence?lang=en) · [中文](https://elunvi.fun/games/the-long-silence?lang=zh-Hans) |
-| 150 | **THIMBLE KNIGHTS: Animal Card Battle (顶针骑士团 · 动物卡牌对战)** | Card games (卡牌) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/thimble-knights?lang=en) · [中文](https://elunvi.fun/games/thimble-knights?lang=zh-Hans) |
-| 151 | **Thin Ice (薄冰)** | Arcade (街机) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/thin-ice?lang=en) · [中文](https://elunvi.fun/games/thin-ice?lang=zh-Hans) |
-| 152 | **Three Inches Tall (三英寸高 · 迷你厨房赛车)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/three-inches-tall?lang=en) · [中文](https://elunvi.fun/games/three-inches-tall?lang=zh-Hans) |
-| 153 | **Three Kingdoms Puzzles (三国解谜)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/three-kingdoms?lang=en) · [中文](https://elunvi.fun/games/three-kingdoms?lang=zh-Hans) |
-| 154 | **Tidebound (珊瑚航海记)** | Adventure (冒险) | `desktop, mobile` | en, zh-Hans | [EN](https://elunvi.fun/games/tidebound?lang=en) · [中文](https://elunvi.fun/games/tidebound?lang=zh-Hans) |
-| 155 | **Tokyo Drift (东京漂移 · Tokyo Drift)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/tokyo-drift?lang=en) · [中文](https://elunvi.fun/games/tokyo-drift?lang=zh-Hans) |
-| 156 | **Train Painter (绘轨列车)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/train-painter?lang=en) · [中文](https://elunvi.fun/games/train-painter?lang=zh-Hans) |
-| 157 | **TSUCHIDAMA · Shiny Mud Ball (闪亮泥球 · 光泽抛光)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/tsuchidama-clay?lang=en) · [中文](https://elunvi.fun/games/tsuchidama-clay?lang=zh-Hans) |
-| 158 | **Uncle Wang’s Life (王大爷的生活)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/uncle-wang-life?lang=en) · [中文](https://elunvi.fun/games/uncle-wang-life?lang=zh-Hans) |
-| 159 | **UNDERRUN (UNDERRUN · 地下重启)** | Shooter (射击) | `desktop` | en, zh-Hans | [EN](https://elunvi.fun/games/underrun?lang=en) · [中文](https://elunvi.fun/games/underrun?lang=zh-Hans) |
-| 160 | **Voidlight (虚空之光 · Voidlight)** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/voidlight?lang=en) · [中文](https://elunvi.fun/games/voidlight?lang=zh-Hans) |
-| 161 | **Weird Invasion (诡异入侵)** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/weird-invasion?lang=en) · [中文](https://elunvi.fun/games/weird-invasion?lang=zh-Hans) |
-| 162 | **Whale Song (幽蓝鲸歌)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/whale-song?lang=en) · [中文](https://elunvi.fun/games/whale-song?lang=zh-Hans) |
-| 163 | **Wok-ing Dead — Chinatown (守护夜排档 Wok-ing Dead)** | Shooter (射击) | `desktop` | zh-Hans, zh-Hant, en, ja | [EN](https://elunvi.fun/games/wokingdead?lang=en) · [中文](https://elunvi.fun/games/wokingdead?lang=zh-Hans) |
-| 164 | **Yuguang Islands (渔光群岛)** | Adventure (冒险) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/yuguang-islands?lang=en) · [中文](https://elunvi.fun/games/yuguang-islands?lang=zh-Hans) |
-| 165 | **Zombie Attack (僵尸袭来)** | Tower defense (塔防) | `desktop, mobile` | zh-Hans (partial: en) | [EN](https://elunvi.fun/games/zombie-attack?lang=en) · [中文](https://elunvi.fun/games/zombie-attack?lang=zh-Hans) |
-| 166 | **Zombie Gunner (僵尸枪手)** | Shooter (射击) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/zombie-gunner?lang=en) · [中文](https://elunvi.fun/games/zombie-gunner?lang=zh-Hans) |
-| 167 | **Zombie Merge Defense (合成塔防打僵尸)** | Tower defense (塔防) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/zombie-merge-defense?lang=en) · [中文](https://elunvi.fun/games/zombie-merge-defense?lang=zh-Hans) |
-| 168 | **ZOMPOP** | Horde survival (割草生存) | `desktop` | en (partial: zh-Hans, ja) | [EN](https://elunvi.fun/games/zompop?lang=en) · [中文](https://elunvi.fun/games/zompop?lang=zh-Hans) |
+| 4 | **3 Cozy Japanese Craft Sims in Your Browser: Cake Nappe, MARUGORI & FLUFF Guide (三款治愈系匠人小品合集攻略：《蛋糕抹面》《削圆冰》《FLUFF 洗毛绒玩偶》)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/cake-nappe-marugori-cozy-craft-guide?lang=en) · [中文](https://elunvi.fun/articles/cake-nappe-marugori-cozy-craft-guide?lang=zh-Hans) |
+| 5 | **5mm ABOVE · Micro-Aim Duel (瞄准 5 毫米上方 · 极限枪斗术)** | Action (动作) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/five-mm-above?lang=en) · [中文](https://elunvi.fun/games/five-mm-above?lang=zh-Hans) |
+| 6 | **7 Best Free Mobile Browser Games (Touch-Verified, No App Download) (2026 免下载手机网页游戏精选：经真机触控验证的 7 款竖屏/横屏必玩佳作)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/best-free-mobile-browser-games-no-download?lang=en) · [中文](https://elunvi.fun/articles/best-free-mobile-browser-games-no-download?lang=zh-Hans) |
+| 7 | **A Dark Room (小黑屋)** | Adventure (冒险) | `desktop, mobile` | en, zh-Hans, zh-Hant | [EN](https://elunvi.fun/games/a-dark-room?lang=en) · [中文](https://elunvi.fun/games/a-dark-room?lang=zh-Hans) |
+| 8 | **A Dark Room Survival Guide: From the First Fire to the Dusty Path & Final Launch (《小黑屋 A Dark Room》无剧透生存攻略：生火建村、分配人力与荒原探索准备)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/a-dark-room-walkthrough-survival-guide?lang=en) · [中文](https://elunvi.fun/articles/a-dark-room-walkthrough-survival-guide?lang=zh-Hans) |
+| 9 | **Achroma** | Shooter (射击) | `desktop, mobile` | en, zh-Hans, zh-Hant, ja | [EN](https://elunvi.fun/games/achroma?lang=en) · [中文](https://elunvi.fun/games/achroma?lang=zh-Hans) |
+| 10 | **Achroma Strategy Guide: Skill Chip Synergies, Dual Weapons & Endless Floor Runs (《无色迷城 Achroma》深度攻略：双武器分工、技能芯片搭配与无尽层续航技巧)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/achroma-skill-chip-dungeon-guide?lang=en) · [中文](https://elunvi.fun/articles/achroma-skill-chip-dungeon-guide?lang=zh-Hans) |
+| 11 | **AI Match-3 Battle (AI 大乱斗 · 消消乐)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/ai-match3-battle?lang=en) · [中文](https://elunvi.fun/games/ai-match3-battle?lang=zh-Hans) |
+| 12 | **Ammara Learning Playground (阿玛拉益智乐园)** | Brain training (益智) | `desktop, mobile` | zh-Hans, en, ms | [EN](https://elunvi.fun/games/ammara-learning?lang=en) · [中文](https://elunvi.fun/games/ammara-learning?lang=zh-Hans) |
+| 13 | **Apex Rush (巅峰飞驰)** | Racing (竞速) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/apex-rush?lang=en) · [中文](https://elunvi.fun/games/apex-rush?lang=zh-Hans) |
+| 14 | **Autumn Wind (秋叶乘风)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/autumn-wind?lang=en) · [中文](https://elunvi.fun/games/autumn-wind?lang=zh-Hans) |
+| 15 | **Ball Blitz (一球炸屏)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/ball-blitz?lang=en) · [中文](https://elunvi.fun/games/ball-blitz?lang=zh-Hans) |
+| 16 | **Beach Footvolley (沙滩足排球)** | Sports (体育) | `desktop, mobile` | zh-Hans, en, pt-BR | [EN](https://elunvi.fun/games/futevolei?lang=en) · [中文](https://elunvi.fun/games/futevolei?lang=zh-Hans) |
+| 17 | **Bell Tower (金绳钟楼)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/bell-tower?lang=en) · [中文](https://elunvi.fun/games/bell-tower?lang=zh-Hans) |
+| 18 | **Bickering Brothers (怨种兄弟)** | Horde survival (割草生存) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/bickering-brothers?lang=en) · [中文](https://elunvi.fun/games/bickering-brothers?lang=zh-Hans) |
+| 19 | **Bickering Brothers Defense Guide: Why It Hooks You, Merge Tactics & Classroom Formations (《怨种兄弟》午夜教室守波攻略：为什么上头、召唤合成技巧与站位防漏指南)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/bickering-brothers-classroom-defense-guide?lang=en) · [中文](https://elunvi.fun/articles/bickering-brothers-classroom-defense-guide?lang=zh-Hans) |
+| 20 | **Big Soccer (大足球派对 · Big Soccer)** | Sports (体育) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/big-soccer?lang=en) · [中文](https://elunvi.fun/games/big-soccer?lang=zh-Hans) |
+| 21 | **Birthday Guesser · Binary Oracle (你的生日，我来猜 · 心灵读数)** | Brain training (益智) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/tanjoubi-guess?lang=en) · [中文](https://elunvi.fun/games/tanjoubi-guess?lang=zh-Hans) |
+| 22 | **BLACKTIDE (黑潮：黑帆决斗)** | Action (动作) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/blacktide?lang=en) · [中文](https://elunvi.fun/games/blacktide?lang=zh-Hans) |
+| 23 | **Bonbon Rally (糖霜飞驰)** | Racing (竞速) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/bonbon-rally?lang=en) · [中文](https://elunvi.fun/games/bonbon-rally?lang=zh-Hans) |
+| 24 | **BOOM: 99-Bot Arena (爆弹大逃杀 · BOOM)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/boom?lang=en) · [中文](https://elunvi.fun/games/boom?lang=zh-Hans) |
+| 25 | **Bouncy Party (云端糖果乐园 · BOUNCY PARTY)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/bouncy-party?lang=en) · [中文](https://elunvi.fun/games/bouncy-party?lang=zh-Hans) |
+| 26 | **Breakline (破浪线 · Breakline 3D 冲浪)** | Sports (体育) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/breakline?lang=en) · [中文](https://elunvi.fun/games/breakline?lang=zh-Hans) |
+| 27 | **Breakline 3D Surfing Guide: 9 Coastal Spots, Cutbacks, Barrels & Aerial Backflips (《破浪线 Breakline》3D 冲浪攻略：九大浪点、回切穿桶与空中后空翻连招)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/breakline-surfing-guide?lang=en) · [中文](https://elunvi.fun/articles/breakline-surfing-guide?lang=zh-Hans) |
+| 28 | **BrickGuard (积木防线)** | Tower defense (塔防) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/brickguard?lang=en) · [中文](https://elunvi.fun/games/brickguard?lang=zh-Hans) |
+| 29 | **Bubble Balloon (泡泡飞行记)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/bubble-balloon?lang=en) · [中文](https://elunvi.fun/games/bubble-balloon?lang=zh-Hans) |
+| 30 | **Cake Nappe · Frosting Master (蛋糕抹面 · 奶油匠人)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/cake-nappe?lang=en) · [中文](https://elunvi.fun/games/cake-nappe?lang=zh-Hans) |
+| 31 | **Calamity Survivors** | Horde survival (割草生存) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/calamity-survivors?lang=en) · [中文](https://elunvi.fun/games/calamity-survivors?lang=zh-Hans) |
+| 32 | **Calamity Survivors Build Guide: Warrior, Archer & Mage Swamp Survival (《Calamity Survivors》三职业沼泽攻略：为什么推荐、技能构筑与灵魂绕圈法)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/calamity-survivors-class-build-guide?lang=en) · [中文](https://elunvi.fun/articles/calamity-survivors-class-build-guide?lang=zh-Hans) |
+| 33 | **Candy Match (糖果消消乐)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/candy-match?lang=en) · [中文](https://elunvi.fun/games/candy-match?lang=zh-Hans) |
+| 34 | **Catch Pig (抓小猪)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/catch-pig?lang=en) · [中文](https://elunvi.fun/games/catch-pig?lang=zh-Hans) |
+| 35 | **Chalk Dodge · Classroom Reflex (躲避粉笔 · 课堂打盹大作战)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/chalk-dodge?lang=en) · [中文](https://elunvi.fun/games/chalk-dodge?lang=zh-Hans) |
+| 36 | **ChangFeng · Cloud Flight (长风 · 云海飞行)** | Simulation (模拟经营) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/changfeng?lang=en) · [中文](https://elunvi.fun/games/changfeng?lang=zh-Hans) |
+| 37 | **Charge Tank (战车向前冲)** | Strategy (策略) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/charge-tank?lang=en) · [中文](https://elunvi.fun/games/charge-tank?lang=zh-Hans) |
+| 38 | **Charge Tank Guide: Grid-Merge Loadouts, Trait Picks & Wave Strategy (《战车向前冲》配装攻略与推荐理由：背包格子合成、词条取舍与破甲思路)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/charge-tank-weapon-loadout-guide?lang=en) · [中文](https://elunvi.fun/articles/charge-tank-weapon-loadout-guide?lang=zh-Hans) |
+| 39 | **Christmas Match (圣诞消消乐)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/christmas-match?lang=en) · [中文](https://elunvi.fun/games/christmas-match?lang=zh-Hans) |
+| 40 | **Cinderwake** | Horde survival (割草生存) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/cinderwake?lang=en) · [中文](https://elunvi.fun/games/cinderwake?lang=zh-Hans) |
+| 41 | **Cinderwake Survival Guide: Ash Plains Kiting, Dash Windows & Spell Synergies (《Cinderwake》灰烬平原割草攻略：电脑键鼠绕圈走位、冲刺保命与三选一构筑)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/cinderwake-ash-plains-build-guide?lang=en) · [中文](https://elunvi.fun/articles/cinderwake-ash-plains-build-guide?lang=zh-Hans) |
+| 42 | **Cinderwatch (余烬守望)** | Tower defense (塔防) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/cinderwatch?lang=en) · [中文](https://elunvi.fun/games/cinderwatch?lang=zh-Hans) |
+| 43 | **Clockwork Heist (钟楼奇盗)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/clockwork-heist?lang=en) · [中文](https://elunvi.fun/games/clockwork-heist?lang=zh-Hans) |
+| 44 | **Covelet (潮汐小筑)** | Simulation (模拟经营) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/covelet?lang=en) · [中文](https://elunvi.fun/games/covelet?lang=zh-Hans) |
+| 45 | **CrossFire 3D: Transport Ship (运输船 · 穿越火线 3D)** | Shooter (射击) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/cf-ship?lang=en) · [中文](https://elunvi.fun/games/cf-ship?lang=zh-Hans) |
+| 46 | **Crown & Cart (王冠与马车 · Crown & Cart)** | Strategy (策略) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/crown-and-cart?lang=en) · [中文](https://elunvi.fun/games/crown-and-cart?lang=zh-Hans) |
+| 47 | **Cute Sketch Morph (怎么画都会变成可爱的女孩)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/kawaii-oekaki?lang=en) · [中文](https://elunvi.fun/games/kawaii-oekaki?lang=zh-Hans) |
+| 48 | **Dawn Rekindled (长夜归火)** | Tower defense (塔防) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/dawn-rekindled?lang=en) · [中文](https://elunvi.fun/games/dawn-rekindled?lang=zh-Hans) |
+| 49 | **Dawnlings (晨光小灵 · Dawnlings)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/dawnlings?lang=en) · [中文](https://elunvi.fun/games/dawnlings?lang=zh-Hans) |
+| 50 | **Dawnlings Valley Guide: Papercut Charm, Split/Gather Physics & Full Collectibles (《晨光小灵》剪纸山谷攻略与推荐理由：倾斜控速、分裂聚拢与全收集指南)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/dawnlings-valley-collectibles-guide?lang=en) · [中文](https://elunvi.fun/articles/dawnlings-valley-collectibles-guide?lang=zh-Hans) |
+| 51 | **DEAD END 319 Probability Guide: Exact Survival Odds & Cash-Out Ladder Tactics (《319 死局按钮》概率攻略：真实存活曲线、数学陷阱与见好就收撤离梯队)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/dead-end-319-probability-cashout-guide?lang=en) · [中文](https://elunvi.fun/articles/dead-end-319-probability-cashout-guide?lang=zh-Hans) |
+| 52 | **DEAD END 319 · Risk Button (319 死局按钮 · 按一次 200 万)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/dead-end-319?lang=en) · [中文](https://elunvi.fun/games/dead-end-319?lang=zh-Hans) |
+| 53 | **Dead End Drive** | Shooter (射击) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/dead-end-drive?lang=en) · [中文](https://elunvi.fun/games/dead-end-drive?lang=zh-Hans) |
+| 54 | **Desktop Browser Shooter Guide: Transport Ship Flanking & INKWAVE 4v4 Turf Flow (电脑端 3D 射击双作指南：《运输船》卡点突袭与《INKWAVE》4v4 涂地节奏)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/cf-ship-inkwave-browser-shooter-guide?lang=en) · [中文](https://elunvi.fun/articles/cf-ship-inkwave-browser-shooter-guide?lang=zh-Hans) |
+| 55 | **Dragon Shooter (打了个龙)** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/dragon?lang=en) · [中文](https://elunvi.fun/games/dragon?lang=zh-Hans) |
+| 56 | **Draw Water Glass & Save the Dog Guide: 3-Star Ink Lines & Bee-Proof Physics (物理划线双作攻略与推荐理由：《画线水杯》三星省墨与《救救狗狗》防蜂神形状)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/draw-water-glass-save-the-dog-physics-guide?lang=en) · [中文](https://elunvi.fun/articles/draw-water-glass-save-the-dog-physics-guide?lang=zh-Hans) |
+| 57 | **Draw Water Glass (画线水杯)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/draw-water-glass?lang=en) · [中文](https://elunvi.fun/games/draw-water-glass?lang=zh-Hans) |
+| 58 | **Dune Surfer (沙丘滑手)** | Sports (体育) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/dune-surfer?lang=en) · [中文](https://elunvi.fun/games/dune-surfer?lang=zh-Hans) |
+| 59 | **EBB: A Droplet’s Journey (EBB：水滴奇旅)** | Platformer (平台跳跃) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/ebb?lang=en) · [中文](https://elunvi.fun/games/ebb?lang=zh-Hans) |
+| 60 | **ECHO: The Atrium (回响中庭 · 时空镜像解谜)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/echo-play?lang=en) · [中文](https://elunvi.fun/games/echo-play?lang=zh-Hans) |
+| 61 | **Ember Freight (余烬货运线)** | Strategy (策略) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/ember-freight?lang=en) · [中文](https://elunvi.fun/games/ember-freight?lang=zh-Hans) |
+| 62 | **Ember Freight Guide: Conveyor Ammo Logistics, Splitters & 4-Wave Tower Defense (《余烬货运线》工厂塔防攻略：传送带供弹物流、分流器布局与四波稳守技巧)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/ember-freight-conveyor-tower-defense-guide?lang=en) · [中文](https://elunvi.fun/articles/ember-freight-conveyor-tower-defense-guide?lang=zh-Hans) |
+| 63 | **Ember Path (余烬之路)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/ember-path?lang=en) · [中文](https://elunvi.fun/games/ember-path?lang=zh-Hans) |
+| 64 | **Emberfall (余烬陨落)** | Role-playing (角色扮演) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/emberfall?lang=en) · [中文](https://elunvi.fun/games/emberfall?lang=zh-Hans) |
+| 65 | **Emberwalker (余烬行者)** | Horde survival (割草生存) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/emberwalker?lang=en) · [中文](https://elunvi.fun/games/emberwalker?lang=zh-Hans) |
+| 66 | **Engineering Log: How We Shrunk Three 3D WebGL Browser Games by Over 70% for 4G Play (工程实录：我们如何把三款 3D 网页游戏的包体砍掉 70% 以上，跑顺 4G 秒开体验)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/shrinking-webgl-browser-games-for-mobile?lang=en) · [中文](https://elunvi.fun/articles/shrinking-webgl-browser-games-for-mobile?lang=zh-Hans) |
+| 67 | **Everything Eater (万物吞噬)** | Arcade (街机) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/everything-eater?lang=en) · [中文](https://elunvi.fun/games/everything-eater?lang=zh-Hans) |
+| 68 | **Fabled Revolutions** | Action (动作) | `desktop` | en, zh-Hans | [EN](https://elunvi.fun/games/fabled-revolutions?lang=en) · [中文](https://elunvi.fun/games/fabled-revolutions?lang=zh-Hans) |
+| 69 | **Face Makeover Simulator 3D (全脸化妆模拟器 · 3D 变装工坊)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/face-makeover?lang=en) · [中文](https://elunvi.fun/games/face-makeover?lang=zh-Hans) |
+| 70 | **Family-Friendly Browser Games Guide: Ammara Learning Playground & Dawnlings (亲子与儿童友好网页游戏推荐：《阿玛拉益智乐园》10 款互动玩法与《晨光小灵》)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/ammara-learning-family-browser-games-guide?lang=en) · [中文](https://elunvi.fun/articles/ammara-learning-family-browser-games-guide?lang=zh-Hans) |
+| 71 | **Find the Raden · Craft Puzzle (寻找螺钿 · 漆器纹样挑错)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/raden-puzzle?lang=en) · [中文](https://elunvi.fun/games/raden-puzzle?lang=zh-Hans) |
+| 72 | **FLUFF · Wash the Plushie (清洗毛绒玩偶 · FLUFF 舒压洗护)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/fluff-wash?lang=en) · [中文](https://elunvi.fun/games/fluff-wash?lang=zh-Hans) |
+| 73 | **Fog Shepherd (雾林引鹿)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/fog-shepherd?lang=en) · [中文](https://elunvi.fun/games/fog-shepherd?lang=zh-Hans) |
+| 74 | **FOXSHIFT (赤狐跃迁 · FOXSHIFT 3D 机甲空战)** | Shooter (射击) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/foxshift?lang=en) · [中文](https://elunvi.fun/games/foxshift?lang=zh-Hans) |
+| 75 | **FOXSHIFT 3D Mecha Guide: Pilots, Gate Scoring, Missile Parries & Upgrades (《赤狐跃迁 FOXSHIFT》深度攻略：三台机甲对比、加力穿门双倍分与弹反时机)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/foxshift-mecha-flight-guide?lang=en) · [中文](https://elunvi.fun/articles/foxshift-mecha-flight-guide?lang=zh-Hans) |
+| 76 | **Frontier Atlas (边境舆图)** | Strategy (策略) | `desktop, mobile` | en, zh-Hans | [EN](https://elunvi.fun/games/frontier-atlas?lang=en) · [中文](https://elunvi.fun/games/frontier-atlas?lang=zh-Hans) |
+| 77 | **Glass Greenhouse (云端玻璃花房)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/glass-greenhouse?lang=en) · [中文](https://elunvi.fun/games/glass-greenhouse?lang=zh-Hans) |
+| 78 | **God Simulator (上帝模拟器)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/god-simulator?lang=en) · [中文](https://elunvi.fun/games/god-simulator?lang=zh-Hans) |
+| 79 | **God Simulator Sandbox Guide: Island Building, Civilization Loops & Disaster Tests (《上帝模拟器》像素沙盒攻略与推荐理由：造岛育文明与灾厄演化玩法)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/god-simulator-civilization-sandbox-guide?lang=en) · [中文](https://elunvi.fun/articles/god-simulator-civilization-sandbox-guide?lang=zh-Hans) |
+| 80 | **Grandma’s Penghu Bay (外婆澎湖湾)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/grandmas-penghu-bay?lang=en) · [中文](https://elunvi.fun/games/grandmas-penghu-bay?lang=zh-Hans) |
+| 81 | **Great Powers RTS (大国崛起 · 雪岭入海)** | Strategy (策略) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/great-powers-rts?lang=en) · [中文](https://elunvi.fun/games/great-powers-rts?lang=zh-Hans) |
+| 82 | **GYAKUSHIN · Push the Lead Back (倒插铅芯 · 按芯还原)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/gyakushin-pen?lang=en) · [中文](https://elunvi.fun/games/gyakushin-pen?lang=zh-Hans) |
+| 83 | **Hex Fragments (六角碎片拼图)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/hex-fragments?lang=en) · [中文](https://elunvi.fun/games/hex-fragments?lang=zh-Hans) |
+| 84 | **Horde Bowl 3D (狂潮保龄 3D)** | Horde survival (割草生存) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/horde-bowl?lang=en) · [中文](https://elunvi.fun/games/horde-bowl?lang=zh-Hans) |
+| 85 | **Horde Bowl 3D Guide: Ragdoll Bowling Chains, 8 Heroes & OMEGA Builds (《狂潮保龄 3D》深度攻略：布娃娃撞飞连击、8位英雄与OMEGA合成推荐)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/horde-bowl-3d-survival-guide?lang=en) · [中文](https://elunvi.fun/articles/horde-bowl-3d-survival-guide?lang=zh-Hans) |
+| 86 | **Hourglass (沙漏行旅)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/hourglass?lang=en) · [中文](https://elunvi.fun/games/hourglass?lang=zh-Hans) |
+| 87 | **How to Beat 2048 Consistently: Corner Anchor, Monotonic Snake & Recovery Moves (2048 稳定通关攻略：角落锚点法、蛇形排序与残局救场技巧)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/2048-strategy-masterclass?lang=en) · [中文](https://elunvi.fun/articles/2048-strategy-masterclass?lang=zh-Hans) |
+| 88 | **HyperRogue (HyperRogue · 曲境探险)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/hyperrogue?lang=en) · [中文](https://elunvi.fun/games/hyperrogue?lang=zh-Hans) |
+| 89 | **Ink Fox (墨狐)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/ink-fox?lang=en) · [中文](https://elunvi.fun/games/ink-fox?lang=zh-Hans) |
+| 90 | **INKWAVE · Turf Riot** | Shooter (射击) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/inkwave?lang=en) · [中文](https://elunvi.fun/games/inkwave?lang=zh-Hans) |
+| 91 | **Inside Elunvi Games QA: Origin Sandboxing, Touch Verification & Honest Language Labels (Elunvi Games 上架品控实录：跨源沙盒隔离、真机触控验证与如实语言标注)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/browser-game-sandbox-security-touch-testing?lang=en) · [中文](https://elunvi.fun/articles/browser-game-sandbox-security-touch-testing?lang=zh-Hans) |
+| 92 | **Isleward (浮岛守望)** | Tower defense (塔防) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/isleward?lang=en) · [中文](https://elunvi.fun/games/isleward?lang=zh-Hans) |
+| 93 | **Jellyworks (软糖工厂 · Jellyworks)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/jellyworks?lang=en) · [中文](https://elunvi.fun/games/jellyworks?lang=zh-Hans) |
+| 94 | **Jungle Jetboat Jump (丛林快艇：跃峡)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/jungle-jetboat-jump?lang=en) · [中文](https://elunvi.fun/games/jungle-jetboat-jump?lang=zh-Hans) |
+| 95 | **Kartboard (纸板卡丁车 · Kartboard)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/kartboard?lang=en) · [中文](https://elunvi.fun/games/kartboard?lang=zh-Hans) |
+| 96 | **KERAUNOS** | Shooter (射击) | `desktop` | zh-Hans, en, ja (partial: zh-Hant, ko, es, fr, de, pt-BR) | [EN](https://elunvi.fun/games/keraunos?lang=en) · [中文](https://elunvi.fun/games/keraunos?lang=zh-Hans) |
+| 97 | **Kintsugi Mountain (金缮山)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/kintsugi-mountain?lang=en) · [中文](https://elunvi.fun/games/kintsugi-mountain?lang=zh-Hans) |
+| 98 | **Kite Rider (风筝骑手)** | Sports (体育) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/kite-rider?lang=en) · [中文](https://elunvi.fun/games/kite-rider?lang=zh-Hans) |
+| 99 | **Lantern Vault (灯影地宫)** | Card games (卡牌) | `desktop, mobile` | en, zh-Hans | [EN](https://elunvi.fun/games/lantern-vault?lang=en) · [中文](https://elunvi.fun/games/lantern-vault?lang=zh-Hans) |
+| 100 | **Lanternfall (提灯远行 · Lanternfall)** | Role-playing (角色扮演) | `desktop, mobile` | en, zh-Hans | [EN](https://elunvi.fun/games/lanternfall?lang=en) · [中文](https://elunvi.fun/games/lanternfall?lang=zh-Hans) |
+| 101 | **Lanternfall Tactical RPG Guide: Protecting the Flame, Focus Fire & Flare Timing (《提灯夜行》四人小队战术攻略：守灯氛围、集火优先级与照明弹时机)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/lanternfall-party-tactics-guide?lang=en) · [中文](https://elunvi.fun/articles/lanternfall-party-tactics-guide?lang=zh-Hans) |
+| 102 | **Last Rail (末日移动堡垒)** | Tower defense (塔防) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/last-rail?lang=en) · [中文](https://elunvi.fun/games/last-rail?lang=zh-Hans) |
+| 103 | **Late Edition (晚报快讯 · Late Edition 纸折屋顶跑酷)** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/late-edition?lang=en) · [中文](https://elunvi.fun/games/late-edition?lang=zh-Hans) |
+| 104 | **Legend Journey (传奇之旅)** | Role-playing (角色扮演) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/legend-journey?lang=en) · [中文](https://elunvi.fun/games/legend-journey?lang=zh-Hans) |
+| 105 | **Lie Flat Defense (来躺平呀)** | Strategy (策略) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/lie-flat?lang=en) · [中文](https://elunvi.fun/games/lie-flat?lang=zh-Hans) |
+| 106 | **Little City (手绘小城)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/little-city?lang=en) · [中文](https://elunvi.fun/games/little-city?lang=zh-Hans) |
+| 107 | **Living Trees: 40,000 Leaves (林间风语 · 四万叶片风动)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/living-trees?lang=en) · [中文](https://elunvi.fun/games/living-trees?lang=zh-Hans) |
+| 108 | **Low Sun (低日速降 · Low Sun)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/lowsun?lang=en) · [中文](https://elunvi.fun/games/lowsun?lang=zh-Hans) |
+| 109 | **Lumen Net & Prism Carom Guide: Zero-Guess Circuit Logic & Bank-Shot Marble Merges (纯净解谜双作攻略与推荐理由：《织光网络》零猜解逻辑与《琉璃弹珠》借边连锁)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/lumen-net-prism-carom-logic-puzzle-guide?lang=en) · [中文](https://elunvi.fun/articles/lumen-net-prism-carom-logic-puzzle-guide?lang=zh-Hans) |
+| 110 | **Lumen Net (织光网络)** | Puzzle (益智解谜) | `desktop, mobile` | en, zh-Hans, zh-Hant | [EN](https://elunvi.fun/games/net?lang=en) · [中文](https://elunvi.fun/games/net?lang=zh-Hans) |
+| 111 | **MARUGORI · Ice Ball Carving (削圆冰 · 手工凿冰球)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/marugori-ice?lang=en) · [中文](https://elunvi.fun/games/marugori-ice?lang=zh-Hans) |
+| 112 | **Melon Ops (碎瓜行动)** | Shooter (射击) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/melon-ops?lang=en) · [中文](https://elunvi.fun/games/melon-ops?lang=zh-Hans) |
+| 113 | **Meridian Motorsport (子午线竞速)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/meridian-race?lang=en) · [中文](https://elunvi.fun/games/meridian-race?lang=zh-Hans) |
+| 114 | **Meridian Motorsport Racing Guide: Cornering Lines, Nitro Timing & Grand Prix Splits (《子午线竞速》进阶攻略：走线刹车点、氮气时机与三圈大奖赛提速指南)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/meridian-motorsport-racing-guide?lang=en) · [中文](https://elunvi.fun/articles/meridian-motorsport-racing-guide?lang=zh-Hans) |
+| 115 | **Mirror Sea (镜海)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/mirror-sea?lang=en) · [中文](https://elunvi.fun/games/mirror-sea?lang=zh-Hans) |
+| 116 | **Misty Mountain Gate (雾隐山门 · 苍梧卷)** | Action (动作) | `desktop` | zh-Hans (partial: en) | [EN](https://elunvi.fun/games/wuyin-shanmen?lang=en) · [中文](https://elunvi.fun/games/wuyin-shanmen?lang=zh-Hans) |
+| 117 | **Mossmere · A Living Miniature (苔湖镇 · 微缩城邦生态)** | Simulation (模拟经营) | `desktop, mobile` | en, zh-Hans | [EN](https://elunvi.fun/games/mossmere?lang=en) · [中文](https://elunvi.fun/games/mossmere?lang=zh-Hans) |
+| 118 | **Myriad Swords (万剑归宗)** | Horde survival (割草生存) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/wanjian-guizong?lang=en) · [中文](https://elunvi.fun/games/wanjian-guizong?lang=zh-Hans) |
+| 119 | **Night Alley Dash 5000 (霓虹夜街狂奔 · 5000米大逃亡)** | Action (动作) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/night-alley-dash?lang=en) · [中文](https://elunvi.fun/games/night-alley-dash?lang=zh-Hans) |
+| 120 | **Night Voltage (夜电街球)** | Sports (体育) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/night-voltage?lang=en) · [中文](https://elunvi.fun/games/night-voltage?lang=zh-Hans) |
+| 121 | **NightClub: Drift & Speed (夜城漂移 · NightClub: Drift & Speed)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en, es, fr, hi, pl | [EN](https://elunvi.fun/games/nightclub-driftspeed?lang=en) · [中文](https://elunvi.fun/games/nightclub-driftspeed?lang=zh-Hans) |
+| 122 | **Nightward (守夜人 · Nightward)** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/nightward?lang=en) · [中文](https://elunvi.fun/games/nightward?lang=zh-Hans) |
+| 123 | **NIJIMIX Guide: Hex Color-Mixing Rules, 10-Tile Clears & Space Management (《NIJIMIX ニジミックス》攻略：六角混色规则、满十消除与控盘防卡死技巧)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/nijimix-hex-color-mixing-guide?lang=en) · [中文](https://elunvi.fun/articles/nijimix-hex-color-mixing-guide?lang=zh-Hans) |
+| 124 | **NIJIMIX ニジミックス** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/nijimix?lang=en) · [中文](https://elunvi.fun/games/nijimix?lang=zh-Hans) |
+| 125 | **No Far Shore (没有对岸)** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/no-far-shore?lang=en) · [中文](https://elunvi.fun/games/no-far-shore?lang=zh-Hans) |
+| 126 | **One Stroke Beads (一笔连珠)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/one-stroke-beads?lang=en) · [中文](https://elunvi.fun/games/one-stroke-beads?lang=zh-Hans) |
+| 127 | **One-Keyboard Co-op Guide: How to Master Tidebound Sailing & Split-Role Browser Games (双人同键盘合作指南：《珊瑚航海记 Tidebound》掌舵调帆配合与同屏佳作推荐)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/tidebound-coop-sailing-guide?lang=en) · [中文](https://elunvi.fun/articles/tidebound-coop-sailing-guide?lang=zh-Hans) |
+| 128 | **Open-Source Browser Games Worth Playing: From 13KB UNDERRUN to OpenTTD (附带公开源码的开源网页游戏精选：从 13KB 神作《UNDERRUN》到《OpenTTD》)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/open-source-browser-games-github-guide?lang=en) · [中文](https://elunvi.fun/articles/open-source-browser-games-github-guide?lang=zh-Hans) |
+| 129 | **OpenShanshui: Ink Peaks Flight (飞越水墨山水 · OpenShanshui)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/openshanshui?lang=en) · [中文](https://elunvi.fun/games/openshanshui?lang=zh-Hans) |
+| 130 | **OpenTTD (OpenTTD · 运输大亨)** | Simulation (模拟经营) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/openttd?lang=en) · [中文](https://elunvi.fun/games/openttd?lang=zh-Hans) |
+| 131 | **OpenTTD in Your Browser: Beginner's Blueprint for Your First Profitable Rail Line (网页版《OpenTTD》零基础攻略：第一条稳赚煤矿铁路与双轨信号灯指南)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/openttd-browser-beginner-guide?lang=en) · [中文](https://elunvi.fun/articles/openttd-browser-beginner-guide?lang=zh-Hans) |
+| 132 | **Paper Dragon (纸龙穿峡)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/paper-dragon?lang=en) · [中文](https://elunvi.fun/games/paper-dragon?lang=zh-Hans) |
+| 133 | **Paper Moon Stairs (纸灯登月)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/paper-moon-stairs?lang=en) · [中文](https://elunvi.fun/games/paper-moon-stairs?lang=zh-Hans) |
+| 134 | **Paper Squadron (纸上飞机大战)** | Shooter (射击) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/plane-battle?lang=en) · [中文](https://elunvi.fun/games/plane-battle?lang=zh-Hans) |
+| 135 | **Papertrails (纸境漫游 · Papertrails)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/papertrails?lang=en) · [中文](https://elunvi.fun/games/papertrails?lang=zh-Hans) |
+| 136 | **Petal Pals (花原伙伴 · Petal Pals)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/petal-pals?lang=en) · [中文](https://elunvi.fun/games/petal-pals?lang=zh-Hans) |
+| 137 | **Petit Goal (街头小球王 · Petit Goal)** | Sports (体育) | `desktop, mobile` | zh-Hans, en, fr | [EN](https://elunvi.fun/games/petit-goal?lang=en) · [中文](https://elunvi.fun/games/petit-goal?lang=zh-Hans) |
+| 138 | **Ply2D Voxel Drift (2.5D 像素保时捷漂移)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/ply2d-drift?lang=en) · [中文](https://elunvi.fun/games/ply2d-drift?lang=zh-Hans) |
+| 139 | **Pocket Aces (Pocket Aces · 口袋牌队)** | Card games (卡牌) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/pocket-aces?lang=en) · [中文](https://elunvi.fun/games/pocket-aces?lang=zh-Hans) |
+| 140 | **Porcelain Balance Dash (极速踩稳大挑战 · 和风平衡跑)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/porcelain-balance-dash?lang=en) · [中文](https://elunvi.fun/games/porcelain-balance-dash?lang=zh-Hans) |
+| 141 | **Power Rally (超能网球)** | Sports (体育) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/power-rally?lang=en) · [中文](https://elunvi.fun/games/power-rally?lang=zh-Hans) |
+| 142 | **Presence While Shampooing (洗发水的气息 · 深夜浴室恐怖)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/shampoo-no-kehai?lang=en) · [中文](https://elunvi.fun/games/shampoo-no-kehai?lang=zh-Hans) |
+| 143 | **Presence While Shampooing Guide: Audio Cues, Safe Peeking & Multiple Endings (《洗发水的气息》通关与多结局攻略：闭眼冲洗节奏、声音线索与避坑指南)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/shampoo-no-kehai-endings-guide?lang=en) · [中文](https://elunvi.fun/articles/shampoo-no-kehai-endings-guide?lang=zh-Hans) |
+| 144 | **Prism Carom (琉璃弹珠)** | Puzzle (益智解谜) | `desktop, mobile` | en, zh-Hans | [EN](https://elunvi.fun/games/prism-carom?lang=en) · [中文](https://elunvi.fun/games/prism-carom?lang=zh-Hans) |
+| 145 | **Prism Fall (晶簇消除)** | Puzzle (益智解谜) | `desktop, mobile` | en, zh-Hans, zh-Hant | [EN](https://elunvi.fun/games/same-game?lang=en) · [中文](https://elunvi.fun/games/same-game?lang=zh-Hans) |
+| 146 | **Put Your Phone Down · Focus Bear (放下手机 · 小熊专注陪伴)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/put-your-phone-down?lang=en) · [中文](https://elunvi.fun/games/put-your-phone-down?lang=zh-Hans) |
+| 147 | **Roadster: Cybercity Run (Roadster · 飞跃巨城)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/roadster?lang=en) · [中文](https://elunvi.fun/games/roadster?lang=zh-Hans) |
+| 148 | **Rust Bloom (铁锈花园)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/rust-bloom?lang=en) · [中文](https://elunvi.fun/games/rust-bloom?lang=zh-Hans) |
+| 149 | **Saltline (盐线港区 · Saltline)** | Shooter (射击) | `desktop` | en, zh-Hans | [EN](https://elunvi.fun/games/saltline?lang=en) · [中文](https://elunvi.fun/games/saltline?lang=zh-Hans) |
+| 150 | **Save the Dog (救救狗狗)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/save-the-dog?lang=en) · [中文](https://elunvi.fun/games/save-the-dog?lang=zh-Hans) |
+| 151 | **Shower Rhythm Prank (听声掩护大作战 · 水声节奏)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/shower-rhythm-prank?lang=en) · [中文](https://elunvi.fun/games/shower-rhythm-prank?lang=zh-Hans) |
+| 152 | **SHUTO / EDENFALL (首都高：伊甸陨落)** | Racing (竞速) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/shuto-edenfall?lang=en) · [中文](https://elunvi.fun/games/shuto-edenfall?lang=zh-Hans) |
+| 153 | **SIEGE** | Shooter (射击) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/siege?lang=en) · [中文](https://elunvi.fun/games/siege?lang=zh-Hans) |
+| 154 | **Sky Library (天穹书海)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/sky-library?lang=en) · [中文](https://elunvi.fun/games/sky-library?lang=zh-Hans) |
+| 155 | **Sky Raiders: Metal Storm HD (天空掠袭者 · 金属风暴 HD)** | Shooter (射击) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/sky-raiders?lang=en) · [中文](https://elunvi.fun/games/sky-raiders?lang=zh-Hans) |
+| 156 | **Sky Reach: Deep-Field Survey (Sky Reach：深空勘探)** | Adventure (冒险) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/sky-reach?lang=en) · [中文](https://elunvi.fun/games/sky-reach?lang=zh-Hans) |
+| 157 | **Skybreak (苍穹破晓)** | Shooter (射击) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/skybreak?lang=en) · [中文](https://elunvi.fun/games/skybreak?lang=zh-Hans) |
+| 158 | **Skyfarer (鲸背信使)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/skyfarer?lang=en) · [中文](https://elunvi.fun/games/skyfarer?lang=zh-Hans) |
+| 159 | **Skyhook Rescue (风暴空援)** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/skyhook-rescue?lang=en) · [中文](https://elunvi.fun/games/skyhook-rescue?lang=zh-Hans) |
+| 160 | **Sleep Until the Interview! (赖床到面试前一秒)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/sleep-till-interview?lang=en) · [中文](https://elunvi.fun/games/sleep-till-interview?lang=zh-Hans) |
+| 161 | **Slingsong (星弦飞跃 · Slingsong)** | Arcade (街机) | `desktop, mobile` | en, zh-Hans | [EN](https://elunvi.fun/games/slingsong?lang=en) · [中文](https://elunvi.fun/games/slingsong?lang=zh-Hans) |
+| 162 | **Snow Globe (雪境翻转)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/snow-globe?lang=en) · [中文](https://elunvi.fun/games/snow-globe?lang=zh-Hans) |
+| 163 | **Snowball Village (雪球村 · 冰雪滚雪球)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/snowball-village?lang=en) · [中文](https://elunvi.fun/games/snowball-village?lang=zh-Hans) |
+| 164 | **Snowball Village 3D Guide: Charged Snowballs, Decoy Ambushes & Ice Team Rescue (《雪球村 Snowball Village》3D 攻略：巨型雪球蓄力、雪人伪装伏击与冰湖救队友)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/snowball-village-arena-guide?lang=en) · [中文](https://elunvi.fun/articles/snowball-village-arena-guide?lang=zh-Hans) |
+| 165 | **Snowball · Winter Night (雪球 · 冬夜)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/snowball?lang=en) · [中文](https://elunvi.fun/games/snowball?lang=zh-Hans) |
+| 166 | **Soulforge (灵魂锻炉)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/soulforge?lang=en) · [中文](https://elunvi.fun/games/soulforge?lang=zh-Hans) |
+| 167 | **Space Mower (小行星割草机)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/space-mower?lang=en) · [中文](https://elunvi.fun/games/space-mower?lang=zh-Hans) |
+| 168 | **Stained Glass (彩窗之光)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/stained-glass?lang=en) · [中文](https://elunvi.fun/games/stained-glass?lang=zh-Hans) |
+| 169 | **Starfall (星陨战纪 · Starfall)** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/xingyun-moba?lang=en) · [中文](https://elunvi.fun/games/xingyun-moba?lang=zh-Hans) |
+| 170 | **Starfall 5v5 Browser MOBA Guide: Lane Priority, Jungle Timing & Closing Out Matches (《星陨战纪 Starfall》三路 5v5 实用攻略：兵线节奏、打野时机与稳健推塔指南)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/starfall-5v5-moba-guide?lang=en) · [中文](https://elunvi.fun/articles/starfall-5v5-moba-guide?lang=zh-Hans) |
+| 171 | **Starglade (星林穹域)** | Action (动作) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/starglade-astra?lang=en) · [中文](https://elunvi.fun/games/starglade-astra?lang=zh-Hans) |
+| 172 | **Starlight Train (星夜列车)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/starlight-train?lang=en) · [中文](https://elunvi.fun/games/starlight-train?lang=zh-Hans) |
+| 173 | **Starwatch (星哨塔防 · Starwatch)** | Tower defense (塔防) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/starwatch?lang=en) · [中文](https://elunvi.fun/games/starwatch?lang=zh-Hans) |
+| 174 | **Stick & Steel** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/stick-steel?lang=en) · [中文](https://elunvi.fun/games/stick-steel?lang=zh-Hans) |
+| 175 | **Storm Surfer (风暴冲浪)** | Sports (体育) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/storm-surfer?lang=en) · [中文](https://elunvi.fun/games/storm-surfer?lang=zh-Hans) |
+| 176 | **Storm Surfer Guide: Why This Hoverboard Wave Runner Hooks You & High-Score Tips (《风暴冲浪》高分攻略与推荐理由：浪唇起跳、推进空翻与稳稳落地技巧)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/storm-surfer-hoverboard-tricks-guide?lang=en) · [中文](https://elunvi.fun/articles/storm-surfer-hoverboard-tricks-guide?lang=zh-Hans) |
+| 177 | **STORM: First Lightning (雷霆空战 · STORM)** | Shooter (射击) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/storm?lang=en) · [中文](https://elunvi.fun/games/storm?lang=zh-Hans) |
+| 178 | **Sunflower Silhouette (向日葵剪影)** | Platformer (平台跳跃) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/sunflower-silhouette?lang=en) · [中文](https://elunvi.fun/games/sunflower-silhouette?lang=zh-Hans) |
+| 179 | **Sunny Isles (晴屿物语)** | Puzzle (益智解谜) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/sunny-isles?lang=en) · [中文](https://elunvi.fun/games/sunny-isles?lang=zh-Hans) |
+| 180 | **Sunshine Train Battle (晴空列车激战)** | Shooter (射击) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/sunshine-train-battle?lang=en) · [中文](https://elunvi.fun/games/sunshine-train-battle?lang=zh-Hans) |
+| 181 | **Survive 100 Days (求生100天)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/survive-100?lang=en) · [中文](https://elunvi.fun/games/survive-100?lang=zh-Hans) |
+| 182 | **The 50th Floor Guide: Elevator Weight Limits, Hidden Clues & Survival Choices (《最后一部电梯：50层求生抉择》攻略：负重精算、矛盾线索排查与放行思路)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/fiftieth-floor-elevator-survival-guide?lang=en) · [中文](https://elunvi.fun/articles/fiftieth-floor-elevator-survival-guide?lang=zh-Hans) |
+| 183 | **The 50th Floor · Last Elevator (最后一部电梯 · 50层求生抉择)** | Strategy (策略) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/fiftieth-floor?lang=en) · [中文](https://elunvi.fun/games/fiftieth-floor?lang=zh-Hans) |
+| 184 | **The Adventures of Captain Callisto (卡利斯托队长历险记)** | Platformer (平台跳跃) | `desktop` | en, zh-Hans | [EN](https://elunvi.fun/games/captain-callisto?lang=en) · [中文](https://elunvi.fun/games/captain-callisto?lang=zh-Hans) |
+| 185 | **The Kill Line (斩杀线)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/zhanshaxian?lang=en) · [中文](https://elunvi.fun/games/zhanshaxian?lang=zh-Hans) |
+| 186 | **The Long Silence** | Adventure (冒险) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/the-long-silence?lang=en) · [中文](https://elunvi.fun/games/the-long-silence?lang=zh-Hans) |
+| 187 | **Thimble Knights Guide: Honey Economy, Lane Pushes & Breaking All Three Towers (《顶针骑士团》卡牌对战攻略：蜂蜜费用管理、防守反推与拆塔节奏)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/thimble-knights-deck-honey-guide?lang=en) · [中文](https://elunvi.fun/articles/thimble-knights-deck-honey-guide?lang=zh-Hans) |
+| 188 | **THIMBLE KNIGHTS: Animal Card Battle (顶针骑士团 · 动物卡牌对战)** | Card games (卡牌) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/thimble-knights?lang=en) · [中文](https://elunvi.fun/games/thimble-knights?lang=zh-Hans) |
+| 189 | **Thin Ice (薄冰)** | Arcade (街机) | `desktop` | zh-Hans, en | [EN](https://elunvi.fun/games/thin-ice?lang=en) · [中文](https://elunvi.fun/games/thin-ice?lang=zh-Hans) |
+| 190 | **Three Inches Tall (三英寸高 · 迷你厨房赛车)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/three-inches-tall?lang=en) · [中文](https://elunvi.fun/games/three-inches-tall?lang=zh-Hans) |
+| 191 | **Three Kingdoms Puzzles (三国解谜)** | Puzzle (益智解谜) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/three-kingdoms?lang=en) · [中文](https://elunvi.fun/games/three-kingdoms?lang=zh-Hans) |
+| 192 | **Tidebound (珊瑚航海记)** | Adventure (冒险) | `desktop, mobile` | en, zh-Hans | [EN](https://elunvi.fun/games/tidebound?lang=en) · [中文](https://elunvi.fun/games/tidebound?lang=zh-Hans) |
+| 193 | **Tiny Trail (荒野小径 · Tiny Trail 越野模拟器)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/tinytrail?lang=en) · [中文](https://elunvi.fun/games/tinytrail?lang=zh-Hans) |
+| 194 | **Tokyo Drift & SHUTO / EDENFALL Guide: Garage Drift Combos vs. Neon Open-City Racing (夜战东京赛车双作指南：《东京漂移》车库刷分榜与《首都高：伊甸陨落》自由巡航)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/tokyo-drift-shuto-edenfall-drifting-guide?lang=en) · [中文](https://elunvi.fun/articles/tokyo-drift-shuto-edenfall-drifting-guide?lang=zh-Hans) |
+| 195 | **Tokyo Drift (东京漂移 · Tokyo Drift)** | Racing (竞速) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/tokyo-drift?lang=en) · [中文](https://elunvi.fun/games/tokyo-drift?lang=zh-Hans) |
+| 196 | **Train Painter (绘轨列车)** | Arcade (街机) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/train-painter?lang=en) · [中文](https://elunvi.fun/games/train-painter?lang=zh-Hans) |
+| 197 | **Train Painter Guide: Drawing Smooth Rails, Corner Braking & Station Approaches (《绘轨列车 Train Painter》攻略：顺滑弯轨绘制、入弯减速与稳稳进站技巧)** | - | `desktop` | en | [EN](https://elunvi.fun/articles/train-painter-route-puzzle-guide?lang=en) · [中文](https://elunvi.fun/articles/train-painter-route-puzzle-guide?lang=zh-Hans) |
+| 198 | **TSUCHIDAMA · Shiny Mud Ball (闪亮泥球 · 光泽抛光)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en, ja | [EN](https://elunvi.fun/games/tsuchidama-clay?lang=en) · [中文](https://elunvi.fun/games/tsuchidama-clay?lang=zh-Hans) |
+| 199 | **Uncle Wang’s Life (王大爷的生活)** | Simulation (模拟经营) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/uncle-wang-life?lang=en) · [中文](https://elunvi.fun/games/uncle-wang-life?lang=zh-Hans) |
+| 200 | **UNDERRUN (UNDERRUN · 地下重启)** | Shooter (射击) | `desktop` | en, zh-Hans | [EN](https://elunvi.fun/games/underrun?lang=en) · [中文](https://elunvi.fun/games/underrun?lang=zh-Hans) |
+| 201 | **Voidlight (虚空之光 · Voidlight)** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/voidlight?lang=en) · [中文](https://elunvi.fun/games/voidlight?lang=zh-Hans) |
+| 202 | **Weird Invasion (诡异入侵)** | Action (动作) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/weird-invasion?lang=en) · [中文](https://elunvi.fun/games/weird-invasion?lang=zh-Hans) |
+| 203 | **Whale Song (幽蓝鲸歌)** | Adventure (冒险) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/whale-song?lang=en) · [中文](https://elunvi.fun/games/whale-song?lang=zh-Hans) |
+| 204 | **Wok-ing Dead — Chinatown (守护夜排档 Wok-ing Dead)** | Shooter (射击) | `desktop` | zh-Hans, zh-Hant, en, ja | [EN](https://elunvi.fun/games/wokingdead?lang=en) · [中文](https://elunvi.fun/games/wokingdead?lang=zh-Hans) |
+| 205 | **Yuguang Islands (渔光群岛)** | Adventure (冒险) | `desktop` | zh-Hans | [EN](https://elunvi.fun/games/yuguang-islands?lang=en) · [中文](https://elunvi.fun/games/yuguang-islands?lang=zh-Hans) |
+| 206 | **Zombie Attack (僵尸袭来)** | Tower defense (塔防) | `desktop, mobile` | zh-Hans (partial: en) | [EN](https://elunvi.fun/games/zombie-attack?lang=en) · [中文](https://elunvi.fun/games/zombie-attack?lang=zh-Hans) |
+| 207 | **Zombie Gunner (僵尸枪手)** | Shooter (射击) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/zombie-gunner?lang=en) · [中文](https://elunvi.fun/games/zombie-gunner?lang=zh-Hans) |
+| 208 | **Zombie Merge Defense (合成塔防打僵尸)** | Tower defense (塔防) | `desktop, mobile` | zh-Hans, en | [EN](https://elunvi.fun/games/zombie-merge-defense?lang=en) · [中文](https://elunvi.fun/games/zombie-merge-defense?lang=zh-Hans) |
+| 209 | **ZOMPOP** | Horde survival (割草生存) | `desktop` | en (partial: zh-Hans, ja) | [EN](https://elunvi.fun/games/zompop?lang=en) · [中文](https://elunvi.fun/games/zompop?lang=zh-Hans) |
 
 ---
 
